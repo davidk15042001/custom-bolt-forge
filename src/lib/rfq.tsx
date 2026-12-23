@@ -7,11 +7,14 @@ export type RfqItem = {
   spec: string;
   quantity: string;
   note: string;
+  pricePosition?: number;
 };
 
 type RfqContextValue = {
   items: RfqItem[];
-  add: (item: Omit<RfqItem, "quantity" | "note"> & Partial<Pick<RfqItem, "quantity" | "note">>) => void;
+  add: (
+    item: Omit<RfqItem, "quantity" | "note"> & Partial<Pick<RfqItem, "quantity" | "note">>,
+  ) => void;
   update: (id: string, patch: Partial<RfqItem>) => void;
   remove: (id: string) => void;
   clear: () => void;

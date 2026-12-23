@@ -1,3 +1,4 @@
+import { PriceOverview } from "@/components/site/PriceList";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
@@ -85,6 +86,8 @@ function ProductsIndex() {
           <Link to="/contact">{t("Submit RFQ", "提交询价")}</Link>
         </Button>
       </PageHero>
+
+      <PriceOverview />
 
       <Section className="py-10">
         <div className="grid gap-6 lg:grid-cols-[260px_1fr]">

@@ -1,0 +1,6536 @@
+[
+  {
+    "position": 1,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "8",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 804
+  },
+  {
+    "position": 2,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "10",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 883
+  },
+  {
+    "position": 3,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "12",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 949
+  },
+  {
+    "position": 4,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "14",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1012
+  },
+  {
+    "position": 5,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1086
+  },
+  {
+    "position": 6,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "18",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1194
+  },
+  {
+    "position": 7,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1276
+  },
+  {
+    "position": 8,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "22",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1349
+  },
+  {
+    "position": 9,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1474
+  },
+  {
+    "position": 10,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1732
+  },
+  {
+    "position": 11,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1898
+  },
+  {
+    "position": 12,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2147
+  },
+  {
+    "position": 13,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2482
+  },
+  {
+    "position": 14,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M4",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2645
+  },
+  {
+    "position": 15,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "8",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1094
+  },
+  {
+    "position": 16,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "10",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1226
+  },
+  {
+    "position": 17,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "12",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1335
+  },
+  {
+    "position": 18,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "14",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1456
+  },
+  {
+    "position": 19,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1558
+  },
+  {
+    "position": 20,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "18",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1679
+  },
+  {
+    "position": 21,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1796
+  },
+  {
+    "position": 22,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "22",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1901
+  },
+  {
+    "position": 23,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2087
+  },
+  {
+    "position": 24,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2377
+  },
+  {
+    "position": 25,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2651
+  },
+  {
+    "position": 26,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2941
+  },
+  {
+    "position": 27,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3222
+  },
+  {
+    "position": 28,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3515
+  },
+  {
+    "position": 29,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3802
+  },
+  {
+    "position": 30,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4067
+  },
+  {
+    "position": 31,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M5",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4386
+  },
+  {
+    "position": 32,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "10",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1808
+  },
+  {
+    "position": 33,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "12",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 1952
+  },
+  {
+    "position": 34,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "14",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2075
+  },
+  {
+    "position": 35,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2227
+  },
+  {
+    "position": 36,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "18",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2358
+  },
+  {
+    "position": 37,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2544
+  },
+  {
+    "position": 38,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "22",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2697
+  },
+  {
+    "position": 39,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 2910
+  },
+  {
+    "position": 40,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3293
+  },
+  {
+    "position": 41,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3684
+  },
+  {
+    "position": 42,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4073
+  },
+  {
+    "position": 43,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4435
+  },
+  {
+    "position": 44,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4847
+  },
+  {
+    "position": 45,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 5200
+  },
+  {
+    "position": 46,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 5634
+  },
+  {
+    "position": 47,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 5954
+  },
+  {
+    "position": 48,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 6333
+  },
+  {
+    "position": 49,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 6754
+  },
+  {
+    "position": 50,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 7081
+  },
+  {
+    "position": 51,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 7440
+  },
+  {
+    "position": 52,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 7814
+  },
+  {
+    "position": 53,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8210
+  },
+  {
+    "position": 54,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8589
+  },
+  {
+    "position": 55,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 9397
+  },
+  {
+    "position": 56,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 10159
+  },
+  {
+    "position": 57,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 10915
+  },
+  {
+    "position": 58,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 11683
+  },
+  {
+    "position": 59,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 12440
+  },
+  {
+    "position": 60,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M6",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 13563
+  },
+  {
+    "position": 61,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "10",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3829
+  },
+  {
+    "position": 62,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "12",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 3956
+  },
+  {
+    "position": 63,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "14",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4232
+  },
+  {
+    "position": 64,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4466
+  },
+  {
+    "position": 65,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "18",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4725
+  },
+  {
+    "position": 66,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 4941
+  },
+  {
+    "position": 67,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "22",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 5205
+  },
+  {
+    "position": 68,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 5609
+  },
+  {
+    "position": 69,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 6288
+  },
+  {
+    "position": 70,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 7044
+  },
+  {
+    "position": 71,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 7635
+  },
+  {
+    "position": 72,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8327
+  },
+  {
+    "position": 73,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8985
+  },
+  {
+    "position": 74,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 9664
+  },
+  {
+    "position": 75,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 10362
+  },
+  {
+    "position": 76,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 11074
+  },
+  {
+    "position": 77,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 11737
+  },
+  {
+    "position": 78,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 12422
+  },
+  {
+    "position": 79,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 13206
+  },
+  {
+    "position": 80,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 13805
+  },
+  {
+    "position": 81,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 14529
+  },
+  {
+    "position": 82,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 15165
+  },
+  {
+    "position": 83,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 15802
+  },
+  {
+    "position": 84,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 17272
+  },
+  {
+    "position": 85,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 18642
+  },
+  {
+    "position": 86,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 20245
+  },
+  {
+    "position": 87,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 21621
+  },
+  {
+    "position": 88,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 22992
+  },
+  {
+    "position": 89,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M8",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 24190
+  },
+  {
+    "position": 90,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8155
+  },
+  {
+    "position": 91,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "18",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8583
+  },
+  {
+    "position": 92,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 8918
+  },
+  {
+    "position": 93,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "22",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 9346
+  },
+  {
+    "position": 94,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 9883
+  },
+  {
+    "position": 95,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 10929
+  },
+  {
+    "position": 96,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 11966
+  },
+  {
+    "position": 97,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 13023
+  },
+  {
+    "position": 98,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 14074
+  },
+  {
+    "position": 99,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 15175
+  },
+  {
+    "position": 100,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 16374
+  },
+  {
+    "position": 101,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 17431
+  },
+  {
+    "position": 102,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 18491
+  },
+  {
+    "position": 103,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 19502
+  },
+  {
+    "position": 104,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 20589
+  },
+  {
+    "position": 105,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 21556
+  },
+  {
+    "position": 106,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 22629
+  },
+  {
+    "position": 107,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 23774
+  },
+  {
+    "position": 108,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 24896
+  },
+  {
+    "position": 109,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 26017
+  },
+  {
+    "position": 110,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 28147
+  },
+  {
+    "position": 111,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 30166
+  },
+  {
+    "position": 112,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 32407
+  },
+  {
+    "position": 113,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 34528
+  },
+  {
+    "position": 114,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 36624
+  },
+  {
+    "position": 115,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 39104
+  },
+  {
+    "position": 116,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "170",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 41587
+  },
+  {
+    "position": 117,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "180",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 43054
+  },
+  {
+    "position": 118,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M10",
+    "length": "200",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 47424
+  },
+  {
+    "position": 119,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "16",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 12592
+  },
+  {
+    "position": 120,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "20",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 13165
+  },
+  {
+    "position": 121,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 14421
+  },
+  {
+    "position": 122,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 15776
+  },
+  {
+    "position": 123,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 17260
+  },
+  {
+    "position": 124,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 18801
+  },
+  {
+    "position": 125,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 20299
+  },
+  {
+    "position": 126,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 22057
+  },
+  {
+    "position": 127,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 23662
+  },
+  {
+    "position": 128,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 24867
+  },
+  {
+    "position": 129,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 26425
+  },
+  {
+    "position": 130,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 28351
+  },
+  {
+    "position": 131,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 29621
+  },
+  {
+    "position": 132,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 30888
+  },
+  {
+    "position": 133,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 32409
+  },
+  {
+    "position": 134,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 33924
+  },
+  {
+    "position": 135,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 35474
+  },
+  {
+    "position": 136,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 37019
+  },
+  {
+    "position": 137,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 40754
+  },
+  {
+    "position": 138,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 43517
+  },
+  {
+    "position": 139,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 46866
+  },
+  {
+    "position": 140,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 49921
+  },
+  {
+    "position": 141,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 52977
+  },
+  {
+    "position": 142,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 56063
+  },
+  {
+    "position": 143,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "170",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 59196
+  },
+  {
+    "position": 144,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "180",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 62150
+  },
+  {
+    "position": 145,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "200",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 68364
+  },
+  {
+    "position": 146,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "210",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 72310
+  },
+  {
+    "position": 147,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "220",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 76250
+  },
+  {
+    "position": 148,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "230",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 78839
+  },
+  {
+    "position": 149,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "240",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 81971
+  },
+  {
+    "position": 150,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M12",
+    "length": "250",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 85104
+  },
+  {
+    "position": 151,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 24633
+  },
+  {
+    "position": 152,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 26145
+  },
+  {
+    "position": 153,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 28258
+  },
+  {
+    "position": 154,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 30426
+  },
+  {
+    "position": 155,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 32596
+  },
+  {
+    "position": 156,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 34616
+  },
+  {
+    "position": 157,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 37481
+  },
+  {
+    "position": 158,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 39312
+  },
+  {
+    "position": 159,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 41140
+  },
+  {
+    "position": 160,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 43202
+  },
+  {
+    "position": 161,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 45359
+  },
+  {
+    "position": 162,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 47562
+  },
+  {
+    "position": 163,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 49762
+  },
+  {
+    "position": 164,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 52223
+  },
+  {
+    "position": 165,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 54685
+  },
+  {
+    "position": 166,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 60047
+  },
+  {
+    "position": 167,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 64343
+  },
+  {
+    "position": 168,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 68633
+  },
+  {
+    "position": 169,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 72653
+  },
+  {
+    "position": 170,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 76673
+  },
+  {
+    "position": 171,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 81911
+  },
+  {
+    "position": 172,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "170",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 86686
+  },
+  {
+    "position": 173,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "180",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 89912
+  },
+  {
+    "position": 174,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "190",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 94411
+  },
+  {
+    "position": 175,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M14",
+    "length": "200",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 98912
+  },
+  {
+    "position": 176,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "25",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 29063
+  },
+  {
+    "position": 177,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "30",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 31449
+  },
+  {
+    "position": 178,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "35",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 33984
+  },
+  {
+    "position": 179,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 36762
+  },
+  {
+    "position": 180,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 39588
+  },
+  {
+    "position": 181,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 42186
+  },
+  {
+    "position": 182,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 45028
+  },
+  {
+    "position": 183,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 47877
+  },
+  {
+    "position": 184,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 50498
+  },
+  {
+    "position": 185,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 53280
+  },
+  {
+    "position": 186,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 56190
+  },
+  {
+    "position": 187,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 59031
+  },
+  {
+    "position": 188,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 61766
+  },
+  {
+    "position": 189,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 64501
+  },
+  {
+    "position": 190,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 67343
+  },
+  {
+    "position": 191,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 69964
+  },
+  {
+    "position": 192,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 75909
+  },
+  {
+    "position": 193,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "120",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 81410
+  },
+  {
+    "position": 194,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "130",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 86841
+  },
+  {
+    "position": 195,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "140",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 92093
+  },
+  {
+    "position": 196,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "150",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 97686
+  },
+  {
+    "position": 197,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M16",
+    "length": "160",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 104349
+  },
+  {
+    "position": 207,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 51651
+  },
+  {
+    "position": 208,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 55234
+  },
+  {
+    "position": 209,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 58813
+  },
+  {
+    "position": 210,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 62647
+  },
+  {
+    "position": 211,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 66226
+  },
+  {
+    "position": 212,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 69810
+  },
+  {
+    "position": 213,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 73393
+  },
+  {
+    "position": 214,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 76977
+  },
+  {
+    "position": 215,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 80802
+  },
+  {
+    "position": 216,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 84386
+  },
+  {
+    "position": 217,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 87968
+  },
+  {
+    "position": 218,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "95",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 91552
+  },
+  {
+    "position": 219,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "100",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 95131
+  },
+  {
+    "position": 220,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M18",
+    "length": "110",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 103160
+  },
+  {
+    "position": 231,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "40",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 63888
+  },
+  {
+    "position": 232,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "45",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 67791
+  },
+  {
+    "position": 233,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 72351
+  },
+  {
+    "position": 234,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 76691
+  },
+  {
+    "position": 235,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 81117
+  },
+  {
+    "position": 236,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "65",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 85195
+  },
+  {
+    "position": 237,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "70",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 89744
+  },
+  {
+    "position": 238,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "75",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 94079
+  },
+  {
+    "position": 239,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "80",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 98342
+  },
+  {
+    "position": 240,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "85",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 102929
+  },
+  {
+    "position": 241,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M20",
+    "length": "90",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 107060
+  },
+  {
+    "position": 254,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M22",
+    "length": "50",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 94189
+  },
+  {
+    "position": 255,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M22",
+    "length": "55",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 99997
+  },
+  {
+    "position": 256,
+    "category": "bolts",
+    "family": "Hex bolts",
+    "size": "M22",
+    "length": "60",
+    "standard": "DIN 933 / ISO 4017",
+    "priceCents": 105803
+  },
+  {
+    "position": 345,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "5",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 501
+  },
+  {
+    "position": 346,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "6",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 508
+  },
+  {
+    "position": 347,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "8",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 541
+  },
+  {
+    "position": 348,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "10",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 571
+  },
+  {
+    "position": 349,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 644
+  },
+  {
+    "position": 350,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M2.5",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 705
+  },
+  {
+    "position": 351,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "5",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 487
+  },
+  {
+    "position": 352,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "6",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 499
+  },
+  {
+    "position": 353,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "8",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 573
+  },
+  {
+    "position": 354,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "10",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 620
+  },
+  {
+    "position": 355,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 658
+  },
+  {
+    "position": 356,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 736
+  },
+  {
+    "position": 357,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 792
+  },
+  {
+    "position": 358,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 850
+  },
+  {
+    "position": 359,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 910
+  },
+  {
+    "position": 360,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 967
+  },
+  {
+    "position": 361,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1034
+  },
+  {
+    "position": 362,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1239
+  },
+  {
+    "position": 363,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1443
+  },
+  {
+    "position": 364,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M3",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1648
+  },
+  {
+    "position": 365,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "6",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 790
+  },
+  {
+    "position": 366,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "8",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 862
+  },
+  {
+    "position": 367,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "10",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 955
+  },
+  {
+    "position": 368,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1027
+  },
+  {
+    "position": 369,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1099
+  },
+  {
+    "position": 370,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1171
+  },
+  {
+    "position": 371,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1281
+  },
+  {
+    "position": 372,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1353
+  },
+  {
+    "position": 373,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1464
+  },
+  {
+    "position": 374,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1572
+  },
+  {
+    "position": 375,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1792
+  },
+  {
+    "position": 376,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1991
+  },
+  {
+    "position": 377,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2231
+  },
+  {
+    "position": 378,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2451
+  },
+  {
+    "position": 379,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2710
+  },
+  {
+    "position": 380,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2909
+  },
+  {
+    "position": 381,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M4",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3110
+  },
+  {
+    "position": 382,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "8",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1275
+  },
+  {
+    "position": 383,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "10",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1380
+  },
+  {
+    "position": 384,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1490
+  },
+  {
+    "position": 385,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1596
+  },
+  {
+    "position": 386,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1709
+  },
+  {
+    "position": 387,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1827
+  },
+  {
+    "position": 388,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1936
+  },
+  {
+    "position": 389,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2063
+  },
+  {
+    "position": 390,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2213
+  },
+  {
+    "position": 391,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2497
+  },
+  {
+    "position": 392,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2782
+  },
+  {
+    "position": 393,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3059
+  },
+  {
+    "position": 394,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3343
+  },
+  {
+    "position": 395,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3623
+  },
+  {
+    "position": 396,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3907
+  },
+  {
+    "position": 397,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4203
+  },
+  {
+    "position": 398,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M5",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4488
+  },
+  {
+    "position": 399,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "10",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 1991
+  },
+  {
+    "position": 400,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2139
+  },
+  {
+    "position": 401,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2287
+  },
+  {
+    "position": 402,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2413
+  },
+  {
+    "position": 403,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2565
+  },
+  {
+    "position": 404,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2721
+  },
+  {
+    "position": 405,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 2948
+  },
+  {
+    "position": 406,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3112
+  },
+  {
+    "position": 407,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3499
+  },
+  {
+    "position": 408,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 3901
+  },
+  {
+    "position": 409,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4266
+  },
+  {
+    "position": 410,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4656
+  },
+  {
+    "position": 411,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5031
+  },
+  {
+    "position": 412,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5399
+  },
+  {
+    "position": 413,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5769
+  },
+  {
+    "position": 414,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 6125
+  },
+  {
+    "position": 415,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 6584
+  },
+  {
+    "position": 416,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 6962
+  },
+  {
+    "position": 417,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 7337
+  },
+  {
+    "position": 418,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 7717
+  },
+  {
+    "position": 419,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8092
+  },
+  {
+    "position": 420,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8471
+  },
+  {
+    "position": 421,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8846
+  },
+  {
+    "position": 422,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 9728
+  },
+  {
+    "position": 423,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 10493
+  },
+  {
+    "position": 424,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 11255
+  },
+  {
+    "position": 425,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 12023
+  },
+  {
+    "position": 426,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M6",
+    "length": "150",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 12785
+  },
+  {
+    "position": 427,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "12",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4568
+  },
+  {
+    "position": 428,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "14",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4768
+  },
+  {
+    "position": 429,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 4968
+  },
+  {
+    "position": 430,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5228
+  },
+  {
+    "position": 431,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5446
+  },
+  {
+    "position": 432,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 5802
+  },
+  {
+    "position": 433,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 6222
+  },
+  {
+    "position": 434,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 6775
+  },
+  {
+    "position": 435,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 7425
+  },
+  {
+    "position": 436,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8127
+  },
+  {
+    "position": 437,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8918
+  },
+  {
+    "position": 438,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 9440
+  },
+  {
+    "position": 439,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 10238
+  },
+  {
+    "position": 440,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 10917
+  },
+  {
+    "position": 441,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 11563
+  },
+  {
+    "position": 442,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 12361
+  },
+  {
+    "position": 443,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 13048
+  },
+  {
+    "position": 444,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 13734
+  },
+  {
+    "position": 445,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 14372
+  },
+  {
+    "position": 446,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 15011
+  },
+  {
+    "position": 447,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 15653
+  },
+  {
+    "position": 448,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 16387
+  },
+  {
+    "position": 449,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 17837
+  },
+  {
+    "position": 450,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 19188
+  },
+  {
+    "position": 451,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 20545
+  },
+  {
+    "position": 452,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 21898
+  },
+  {
+    "position": 453,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M8",
+    "length": "150",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 23254
+  },
+  {
+    "position": 454,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "16",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8566
+  },
+  {
+    "position": 455,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "18",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 8988
+  },
+  {
+    "position": 456,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 9352
+  },
+  {
+    "position": 457,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "22",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 9947
+  },
+  {
+    "position": 458,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 10405
+  },
+  {
+    "position": 459,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 11464
+  },
+  {
+    "position": 460,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 12536
+  },
+  {
+    "position": 461,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 13770
+  },
+  {
+    "position": 462,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 14823
+  },
+  {
+    "position": 463,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 15857
+  },
+  {
+    "position": 464,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 16866
+  },
+  {
+    "position": 465,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 17942
+  },
+  {
+    "position": 466,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 18953
+  },
+  {
+    "position": 467,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 20073
+  },
+  {
+    "position": 468,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 21088
+  },
+  {
+    "position": 469,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 22009
+  },
+  {
+    "position": 470,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 23061
+  },
+  {
+    "position": 471,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 24116
+  },
+  {
+    "position": 472,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 25168
+  },
+  {
+    "position": 473,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 26203
+  },
+  {
+    "position": 474,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 28472
+  },
+  {
+    "position": 475,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 30564
+  },
+  {
+    "position": 476,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 32659
+  },
+  {
+    "position": 477,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 34754
+  },
+  {
+    "position": 478,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M10",
+    "length": "150",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 36849
+  },
+  {
+    "position": 479,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "20",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 14292
+  },
+  {
+    "position": 480,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 15790
+  },
+  {
+    "position": 481,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 17205
+  },
+  {
+    "position": 482,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 18602
+  },
+  {
+    "position": 483,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 20198
+  },
+  {
+    "position": 484,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 21833
+  },
+  {
+    "position": 485,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 23151
+  },
+  {
+    "position": 486,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 24746
+  },
+  {
+    "position": 487,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 26262
+  },
+  {
+    "position": 488,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 27779
+  },
+  {
+    "position": 489,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 29095
+  },
+  {
+    "position": 490,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 30811
+  },
+  {
+    "position": 491,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 32326
+  },
+  {
+    "position": 492,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 33843
+  },
+  {
+    "position": 493,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 35360
+  },
+  {
+    "position": 494,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 36916
+  },
+  {
+    "position": 495,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 38432
+  },
+  {
+    "position": 496,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 41745
+  },
+  {
+    "position": 497,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 44794
+  },
+  {
+    "position": 498,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 47841
+  },
+  {
+    "position": 499,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 50887
+  },
+  {
+    "position": 500,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M12",
+    "length": "150",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 53933
+  },
+  {
+    "position": 501,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 24215
+  },
+  {
+    "position": 502,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 26389
+  },
+  {
+    "position": 503,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 28565
+  },
+  {
+    "position": 504,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 31058
+  },
+  {
+    "position": 505,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 33315
+  },
+  {
+    "position": 506,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 35888
+  },
+  {
+    "position": 507,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 37663
+  },
+  {
+    "position": 508,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 40638
+  },
+  {
+    "position": 509,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 42612
+  },
+  {
+    "position": 510,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 44986
+  },
+  {
+    "position": 511,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 47562
+  },
+  {
+    "position": 512,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 50136
+  },
+  {
+    "position": 513,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 52709
+  },
+  {
+    "position": 514,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 55285
+  },
+  {
+    "position": 515,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 57859
+  },
+  {
+    "position": 516,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 60434
+  },
+  {
+    "position": 517,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 63584
+  },
+  {
+    "position": 518,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 69133
+  },
+  {
+    "position": 519,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 73482
+  },
+  {
+    "position": 520,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 77431
+  },
+  {
+    "position": 521,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M14",
+    "length": "150",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 81581
+  },
+  {
+    "position": 522,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "25",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 35932
+  },
+  {
+    "position": 523,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 38005
+  },
+  {
+    "position": 524,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 40078
+  },
+  {
+    "position": 525,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 42953
+  },
+  {
+    "position": 526,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 46025
+  },
+  {
+    "position": 527,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 49098
+  },
+  {
+    "position": 528,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 52371
+  },
+  {
+    "position": 529,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 55643
+  },
+  {
+    "position": 530,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 58717
+  },
+  {
+    "position": 531,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 61790
+  },
+  {
+    "position": 532,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 65062
+  },
+  {
+    "position": 533,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 68335
+  },
+  {
+    "position": 534,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 71608
+  },
+  {
+    "position": 535,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 74882
+  },
+  {
+    "position": 536,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 78154
+  },
+  {
+    "position": 537,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 81426
+  },
+  {
+    "position": 538,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "110",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 84376
+  },
+  {
+    "position": 539,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "120",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 90121
+  },
+  {
+    "position": 540,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "130",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 96267
+  },
+  {
+    "position": 541,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M16",
+    "length": "140",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 102014
+  },
+  {
+    "position": 543,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "30",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 53317
+  },
+  {
+    "position": 544,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 55849
+  },
+  {
+    "position": 545,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 59141
+  },
+  {
+    "position": 546,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 62033
+  },
+  {
+    "position": 547,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 66364
+  },
+  {
+    "position": 548,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 70295
+  },
+  {
+    "position": 549,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 73786
+  },
+  {
+    "position": 550,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 77558
+  },
+  {
+    "position": 551,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 81169
+  },
+  {
+    "position": 552,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "75",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 84821
+  },
+  {
+    "position": 553,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "80",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 87952
+  },
+  {
+    "position": 554,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "85",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 93762
+  },
+  {
+    "position": 555,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "90",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 96854
+  },
+  {
+    "position": 556,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "95",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 100065
+  },
+  {
+    "position": 557,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M18",
+    "length": "100",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 103676
+  },
+  {
+    "position": 563,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "35",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 74226
+  },
+  {
+    "position": 564,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "40",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 77417
+  },
+  {
+    "position": 565,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "45",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 82607
+  },
+  {
+    "position": 566,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "50",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 86595
+  },
+  {
+    "position": 567,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "55",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 91385
+  },
+  {
+    "position": 568,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "60",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 96572
+  },
+  {
+    "position": 569,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "65",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 101082
+  },
+  {
+    "position": 570,
+    "category": "bolts",
+    "family": "Socket head cap screws",
+    "size": "M20",
+    "length": "70",
+    "standard": "DIN 912 / ISO 4762",
+    "priceCents": 106152
+  },
+  {
+    "position": 582,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 788
+  },
+  {
+    "position": 583,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 822
+  },
+  {
+    "position": 584,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 976
+  },
+  {
+    "position": 585,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 992
+  },
+  {
+    "position": 586,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 1425
+  },
+  {
+    "position": 587,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 1491
+  },
+  {
+    "position": 588,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 2824
+  },
+  {
+    "position": 589,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 2874
+  },
+  {
+    "position": 590,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 5499
+  },
+  {
+    "position": 591,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 5998
+  },
+  {
+    "position": 592,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 7988
+  },
+  {
+    "position": 593,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 8070
+  },
+  {
+    "position": 594,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 24794
+  },
+  {
+    "position": 595,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Schweißmutter, Sechskant (DIN 929)",
+    "priceCents": 25627
+  },
+  {
+    "position": 596,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 229
+  },
+  {
+    "position": 597,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 358
+  },
+  {
+    "position": 598,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 491
+  },
+  {
+    "position": 599,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 903
+  },
+  {
+    "position": 600,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 1915
+  },
+  {
+    "position": 601,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 4255
+  },
+  {
+    "position": 602,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 6276
+  },
+  {
+    "position": 603,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 9310
+  },
+  {
+    "position": 604,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 12151
+  },
+  {
+    "position": 605,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 18841
+  },
+  {
+    "position": 606,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 23875
+  },
+  {
+    "position": 607,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M22",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 29913
+  },
+  {
+    "position": 608,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M24",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 43098
+  },
+  {
+    "position": 609,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M27",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 67097
+  },
+  {
+    "position": 610,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M30",
+    "length": "",
+    "standard": "Sechskantmutter DIN 934",
+    "priceCents": 92531
+  },
+  {
+    "position": 613,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 1348
+  },
+  {
+    "position": 614,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 2633
+  },
+  {
+    "position": 615,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 5215
+  },
+  {
+    "position": 616,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 7827
+  },
+  {
+    "position": 617,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 12021
+  },
+  {
+    "position": 618,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 17117
+  },
+  {
+    "position": 619,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 23413
+  },
+  {
+    "position": 620,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter, extra hoch (GB 6175)",
+    "priceCents": 33556
+  },
+  {
+    "position": 621,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Käfigmutter",
+    "priceCents": 2938
+  },
+  {
+    "position": 622,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Käfigmutter",
+    "priceCents": 3218
+  },
+  {
+    "position": 623,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Käfigmutter",
+    "priceCents": 6683
+  },
+  {
+    "position": 624,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Käfigmutter",
+    "priceCents": 15102
+  },
+  {
+    "position": 625,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 625
+  },
+  {
+    "position": 626,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 1005
+  },
+  {
+    "position": 627,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 2180
+  },
+  {
+    "position": 628,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 4076
+  },
+  {
+    "position": 629,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 6186
+  },
+  {
+    "position": 630,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 9962
+  },
+  {
+    "position": 631,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 14511
+  },
+  {
+    "position": 632,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 19998
+  },
+  {
+    "position": 633,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 26744
+  },
+  {
+    "position": 634,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M22",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 37420
+  },
+  {
+    "position": 635,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M24",
+    "length": "",
+    "standard": "Sechskantmutter, hohe Form (GB 6170)",
+    "priceCents": 50083
+  },
+  {
+    "position": 636,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 1102
+  },
+  {
+    "position": 637,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 2274
+  },
+  {
+    "position": 638,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 5104
+  },
+  {
+    "position": 639,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 7458
+  },
+  {
+    "position": 640,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 10959
+  },
+  {
+    "position": 641,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 14567
+  },
+  {
+    "position": 642,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 21106
+  },
+  {
+    "position": 643,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter Linksgewinde",
+    "priceCents": 27105
+  },
+  {
+    "position": 644,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 1028
+  },
+  {
+    "position": 645,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 1135
+  },
+  {
+    "position": 646,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 1659
+  },
+  {
+    "position": 647,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 3780
+  },
+  {
+    "position": 648,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 7002
+  },
+  {
+    "position": 649,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Schweißmutter, Vierkant (GB 928)",
+    "priceCents": 9862
+  },
+  {
+    "position": 650,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 455
+  },
+  {
+    "position": 651,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 535
+  },
+  {
+    "position": 652,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 702
+  },
+  {
+    "position": 653,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 1328
+  },
+  {
+    "position": 654,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 2738
+  },
+  {
+    "position": 655,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 5923
+  },
+  {
+    "position": 656,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Vierkantmutter DIN 557",
+    "priceCents": 9488
+  },
+  {
+    "position": 657,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Hutmutter mit Kunststoffeinsatz DIN 986",
+    "priceCents": 2248
+  },
+  {
+    "position": 658,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Hutmutter mit Kunststoffeinsatz DIN 986",
+    "priceCents": 3690
+  },
+  {
+    "position": 659,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Hutmutter mit Kunststoffeinsatz DIN 986",
+    "priceCents": 5243
+  },
+  {
+    "position": 660,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Hutmutter mit Kunststoffeinsatz DIN 986",
+    "priceCents": 10484
+  },
+  {
+    "position": 661,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 388
+  },
+  {
+    "position": 662,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 512
+  },
+  {
+    "position": 663,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 619
+  },
+  {
+    "position": 664,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 1051
+  },
+  {
+    "position": 665,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 2165
+  },
+  {
+    "position": 666,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 4753
+  },
+  {
+    "position": 667,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 6981
+  },
+  {
+    "position": 668,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 11349
+  },
+  {
+    "position": 669,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 15049
+  },
+  {
+    "position": 670,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 24587
+  },
+  {
+    "position": 671,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter mit Kunststoffeinsatz DIN 985",
+    "priceCents": 31558
+  },
+  {
+    "position": 672,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 1788
+  },
+  {
+    "position": 673,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 1554
+  },
+  {
+    "position": 674,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 1732
+  },
+  {
+    "position": 675,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 2570
+  },
+  {
+    "position": 676,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 4141
+  },
+  {
+    "position": 677,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 10193
+  },
+  {
+    "position": 678,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Rändelmutter, halbsechskant (DIN 178806)",
+    "priceCents": 13412
+  },
+  {
+    "position": 679,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 1442
+  },
+  {
+    "position": 680,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 1444
+  },
+  {
+    "position": 681,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 1573
+  },
+  {
+    "position": 682,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 2340
+  },
+  {
+    "position": 683,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 3880
+  },
+  {
+    "position": 684,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 7614
+  },
+  {
+    "position": 685,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Rändelmutter, flach gerändert (DIN 178801)",
+    "priceCents": 12539
+  },
+  {
+    "position": 686,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 8015
+  },
+  {
+    "position": 687,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 11258
+  },
+  {
+    "position": 688,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 14755
+  },
+  {
+    "position": 689,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 19487
+  },
+  {
+    "position": 690,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 26631
+  },
+  {
+    "position": 691,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 34561
+  },
+  {
+    "position": 692,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 40838
+  },
+  {
+    "position": 693,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M22",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 62559
+  },
+  {
+    "position": 694,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M24",
+    "length": "",
+    "standard": "Kronenmutter (GB 6181)",
+    "priceCents": 70123
+  },
+  {
+    "position": 695,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 559
+  },
+  {
+    "position": 696,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 663
+  },
+  {
+    "position": 697,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 884
+  },
+  {
+    "position": 698,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 1462
+  },
+  {
+    "position": 699,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 3016
+  },
+  {
+    "position": 700,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 5629
+  },
+  {
+    "position": 701,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 8957
+  },
+  {
+    "position": 702,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 15631
+  },
+  {
+    "position": 703,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 21912
+  },
+  {
+    "position": 704,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch DIN 6923",
+    "priceCents": 50153
+  },
+  {
+    "position": 705,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 700
+  },
+  {
+    "position": 706,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 895
+  },
+  {
+    "position": 707,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 1051
+  },
+  {
+    "position": 708,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 1845
+  },
+  {
+    "position": 709,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 3716
+  },
+  {
+    "position": 710,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 6544
+  },
+  {
+    "position": 711,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 12920
+  },
+  {
+    "position": 712,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+    "priceCents": 57716
+  },
+  {
+    "position": 713,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 1207
+  },
+  {
+    "position": 714,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 1242
+  },
+  {
+    "position": 715,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 1437
+  },
+  {
+    "position": 716,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 2847
+  },
+  {
+    "position": 717,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 4962
+  },
+  {
+    "position": 718,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 8884
+  },
+  {
+    "position": 719,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 13672
+  },
+  {
+    "position": 720,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+    "priceCents": 54876
+  },
+  {
+    "position": 721,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Rändelmutter, konisch",
+    "priceCents": 1682
+  },
+  {
+    "position": 722,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Rändelmutter, konisch",
+    "priceCents": 2640
+  },
+  {
+    "position": 723,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Rändelmutter, konisch",
+    "priceCents": 5136
+  },
+  {
+    "position": 724,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Rändelmutter, konisch",
+    "priceCents": 8121
+  },
+  {
+    "position": 725,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 629
+  },
+  {
+    "position": 726,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 670
+  },
+  {
+    "position": 727,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 849
+  },
+  {
+    "position": 728,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 840
+  },
+  {
+    "position": 729,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 1104
+  },
+  {
+    "position": 730,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 1171
+  },
+  {
+    "position": 731,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 1935
+  },
+  {
+    "position": 732,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 2218
+  },
+  {
+    "position": 733,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 3765
+  },
+  {
+    "position": 734,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 4564
+  },
+  {
+    "position": 735,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 8275
+  },
+  {
+    "position": 736,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 10007
+  },
+  {
+    "position": 737,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 12315
+  },
+  {
+    "position": 738,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 15063
+  },
+  {
+    "position": 739,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 22030
+  },
+  {
+    "position": 740,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 23030
+  },
+  {
+    "position": 741,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 29764
+  },
+  {
+    "position": 742,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 29264
+  },
+  {
+    "position": 743,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 48841
+  },
+  {
+    "position": 744,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 51838
+  },
+  {
+    "position": 745,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 57620
+  },
+  {
+    "position": 746,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Hutmutter DIN 1587",
+    "priceCents": 57286
+  },
+  {
+    "position": 749,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.0",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 4505
+  },
+  {
+    "position": 750,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.25",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 4505
+  },
+  {
+    "position": 751,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.0",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 6858
+  },
+  {
+    "position": 752,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.25",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 6858
+  },
+  {
+    "position": 753,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.5",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 6858
+  },
+  {
+    "position": 754,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "14*1.5",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 11008
+  },
+  {
+    "position": 755,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "16*1.5",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 12219
+  },
+  {
+    "position": 756,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "18*1.5",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 22321
+  },
+  {
+    "position": 757,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "20*1.5",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 30253
+  },
+  {
+    "position": 758,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "20*2.0",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 30253
+  },
+  {
+    "position": 759,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "6*0.75",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 1068
+  },
+  {
+    "position": 760,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "8*1.0",
+    "length": "",
+    "standard": "Sechskantmutter Feingewinde (DIN 934)",
+    "priceCents": 2340
+  },
+  {
+    "position": 761,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 4896
+  },
+  {
+    "position": 762,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.0",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 10673
+  },
+  {
+    "position": 763,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.25",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 10673
+  },
+  {
+    "position": 764,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.25",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 15729
+  },
+  {
+    "position": 765,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.5",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 15729
+  },
+  {
+    "position": 766,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "16*1.5",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 36758
+  },
+  {
+    "position": 767,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "8*1.0",
+    "length": "",
+    "standard": "Hutmutter Feingewinde (DIN 1587)",
+    "priceCents": 5063
+  },
+  {
+    "position": 768,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.0",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 2959
+  },
+  {
+    "position": 769,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "10*1.25",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 2959
+  },
+  {
+    "position": 770,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.0",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 4764
+  },
+  {
+    "position": 771,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.25",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 4448
+  },
+  {
+    "position": 772,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "12*1.5",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 4448
+  },
+  {
+    "position": 773,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "14*1.5",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 7265
+  },
+  {
+    "position": 774,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "16*1.5",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 9373
+  },
+  {
+    "position": 775,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "18*1.5",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 13526
+  },
+  {
+    "position": 776,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "20*1.5",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 17703
+  },
+  {
+    "position": 777,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "20*2.0",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 17703
+  },
+  {
+    "position": 778,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "8*1.0",
+    "length": "",
+    "standard": "Flache Sechskantmutter Feingewinde (DIN 439)",
+    "priceCents": 1507
+  },
+  {
+    "position": 779,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 441
+  },
+  {
+    "position": 780,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 722
+  },
+  {
+    "position": 781,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 1391
+  },
+  {
+    "position": 782,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 2959
+  },
+  {
+    "position": 783,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 4348
+  },
+  {
+    "position": 784,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 6632
+  },
+  {
+    "position": 785,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 8524
+  },
+  {
+    "position": 786,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M18",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 12294
+  },
+  {
+    "position": 787,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Flache Sechskantmutter DIN 439",
+    "priceCents": 16071
+  },
+  {
+    "position": 788,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M3",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 1392
+  },
+  {
+    "position": 789,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 1533
+  },
+  {
+    "position": 790,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 1867
+  },
+  {
+    "position": 791,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 2844
+  },
+  {
+    "position": 792,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 4822
+  },
+  {
+    "position": 793,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 9242
+  },
+  {
+    "position": 794,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Flügelmutter DIN 315",
+    "priceCents": 16055
+  },
+  {
+    "position": 795,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M4",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 2316
+  },
+  {
+    "position": 796,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M5",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 2475
+  },
+  {
+    "position": 797,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M6",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 2960
+  },
+  {
+    "position": 798,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M8",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 4570
+  },
+  {
+    "position": 799,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M10",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 8171
+  },
+  {
+    "position": 800,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M12",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 11321
+  },
+  {
+    "position": 801,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M14",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 25437
+  },
+  {
+    "position": 802,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M16",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 28617
+  },
+  {
+    "position": 803,
+    "category": "nuts",
+    "family": "Nuts",
+    "size": "M20",
+    "length": "",
+    "standard": "Sechskantmutter, metallisch sichernd (GB 6184)",
+    "priceCents": 52596
+  },
+  {
+    "position": 804,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ3*7*0.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 120
+  },
+  {
+    "position": 805,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ4*9*0.8",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 185
+  },
+  {
+    "position": 806,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ5*10*0.8",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 202
+  },
+  {
+    "position": 807,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ5*10*1.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 241
+  },
+  {
+    "position": 808,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6*12*1.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 307
+  },
+  {
+    "position": 809,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6*12*1.2",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 396
+  },
+  {
+    "position": 810,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6*12*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 495
+  },
+  {
+    "position": 811,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ8*16*1.2",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 695
+  },
+  {
+    "position": 812,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ8*16*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 870
+  },
+  {
+    "position": 813,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10*20*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 1364
+  },
+  {
+    "position": 814,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10*20*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 1680
+  },
+  {
+    "position": 815,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ12*24*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 1810
+  },
+  {
+    "position": 816,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ12*24*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 2359
+  },
+  {
+    "position": 817,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ14*28*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 3335
+  },
+  {
+    "position": 818,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ14*28*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 3836
+  },
+  {
+    "position": 819,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ16*30*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 3780
+  },
+  {
+    "position": 820,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ16*30*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 5421
+  },
+  {
+    "position": 821,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ18*34*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 7064
+  },
+  {
+    "position": 822,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ20*37*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 8390
+  },
+  {
+    "position": 823,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ22*39*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 9592
+  },
+  {
+    "position": 824,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ24*44*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 11057
+  },
+  {
+    "position": 825,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ24*44*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 13244
+  },
+  {
+    "position": 826,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ27*50*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 15282
+  },
+  {
+    "position": 827,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ27*50*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 20043
+  },
+  {
+    "position": 828,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ30*56*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 25225
+  },
+  {
+    "position": 829,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ33*60*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 28318
+  },
+  {
+    "position": 830,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ36*66*5.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 125",
+    "priceCents": 37216
+  },
+  {
+    "position": 831,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ3",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 73
+  },
+  {
+    "position": 832,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ4",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 117
+  },
+  {
+    "position": 833,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ5",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 187
+  },
+  {
+    "position": 834,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 302
+  },
+  {
+    "position": 835,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ8",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 608
+  },
+  {
+    "position": 836,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 932
+  },
+  {
+    "position": 837,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ12",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 1499
+  },
+  {
+    "position": 838,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ14",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 2239
+  },
+  {
+    "position": 839,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ16",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 3242
+  },
+  {
+    "position": 840,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ18",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 3637
+  },
+  {
+    "position": 841,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ20",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 5704
+  },
+  {
+    "position": 842,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ22",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 6811
+  },
+  {
+    "position": 843,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ24",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 9241
+  },
+  {
+    "position": 844,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ27",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 11135
+  },
+  {
+    "position": 845,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ30",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 15616
+  },
+  {
+    "position": 846,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ33",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 18227
+  },
+  {
+    "position": 847,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ36",
+    "length": "",
+    "standard": "Federring (GB 93 / DIN 127)",
+    "priceCents": 24481
+  },
+  {
+    "position": 848,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ3*9*0.8",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 241
+  },
+  {
+    "position": 849,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ4*12*1.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 460
+  },
+  {
+    "position": 850,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ5*15*1.2",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 739
+  },
+  {
+    "position": 851,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6*18*1.2",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 877
+  },
+  {
+    "position": 852,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ6*18*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 1263
+  },
+  {
+    "position": 853,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ8*24*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 2347
+  },
+  {
+    "position": 854,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ8*24*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 3018
+  },
+  {
+    "position": 855,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10*30*1.5",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 3359
+  },
+  {
+    "position": 856,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10*30*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 4507
+  },
+  {
+    "position": 857,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ10*30*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 6053
+  },
+  {
+    "position": 858,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ12*37*2.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 7102
+  },
+  {
+    "position": 859,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ12*37*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 9988
+  },
+  {
+    "position": 860,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ14*44*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 14523
+  },
+  {
+    "position": 861,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ16*50*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 20191
+  },
+  {
+    "position": 862,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ18*50*3.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 24818
+  },
+  {
+    "position": 863,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ18*56*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 35347
+  },
+  {
+    "position": 864,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ20*60*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 42719
+  },
+  {
+    "position": 865,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ22*66*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 65546
+  },
+  {
+    "position": 866,
+    "category": "anchor-bolts",
+    "family": "Washers & spring washers",
+    "size": "Φ24*72*4.0",
+    "length": "",
+    "standard": "Unterlegscheibe DIN 9021",
+    "priceCents": 77803
+  }
+]

@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { PageHero, Section } from "@/components/site/Section";
 import { useRfq } from "@/lib/rfq";
+import { priceList, priceItemSummary, familyLabel } from "@/data/pricelist";
+import { useLang } from "@/lib/i18n";
 import { useT } from "@/lib/i18n";
 
 export const Route = createFileRoute("/rfq")({
@@ -32,6 +34,7 @@ export const Route = createFileRoute("/rfq")({
 
 function RfqPage() {
   const t = useT();
+  const { lang } = useLang();
   const { items, update, remove, clear } = useRfq();
 
   return (
@@ -48,7 +51,9 @@ function RfqPage() {
       <Section className="py-12">
         {items.length === 0 ? (
           <div className="border border-border bg-card p-10 text-center">
-            <p className="text-lg font-semibold">{t("Your RFQ list is empty", "您的询价清单为空")}</p>
+            <p className="text-lg font-semibold">
+              {t("Your RFQ list is empty", "您的询价清单为空")}
+            </p>
             <p className="mt-2 text-sm text-muted-foreground">
               {t(
                 "Add products from the catalogue, or submit a BOM or drawing directly.",
@@ -73,8 +78,30 @@ function RfqPage() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <p className="eyebrow">{t(item.category)}</p>
-                    <h2 className="text-lg font-semibold">{t(item.name)}</h2>
-                    <p className="spec-value mt-1 text-xs text-muted-foreground">{item.spec.split(" · ").map((part) => part.split(": ").map((value) => t(value)).join(": ")).join(" · ")}</p>
+                    <h2 className="text-lg font-semibold">
+                      {item.pricePosition
+                        ? familyLabel(
+                            priceList.find((r) => r.position === item.pricePosition)!,
+                            lang,
+                          )
+                        : t(item.name)}
+                    </h2>
+                    <p className="spec-value mt-1 text-xs text-muted-foreground">
+                      {item.pricePosition
+                        ? priceItemSummary(
+                            priceList.find((r) => r.position === item.pricePosition)!,
+                            lang,
+                          )
+                        : item.spec
+                            .split(" · ")
+                            .map((part) =>
+                              part
+                                .split(": ")
+                                .map((value) => t(value))
+                                .join(": "),
+                            )
+                            .join(" · ")}
+                    </p>
                   </div>
                   <Button variant="ghost" size="icon" onClick={() => remove(item.id)}>
                     <Trash2 className="h-4 w-4" />
@@ -90,7 +117,10 @@ function RfqPage() {
                   <Input
                     value={item.note}
                     maxLength={200}
-                    placeholder={t("Size / grade / notes (e.g. M20, 10.9, HDG)", "尺寸 / 等级 / 备注（例如：M20，10.9级，热镀锌）")}
+                    placeholder={t(
+                      "Size / grade / notes (e.g. M20, 10.9, HDG)",
+                      "尺寸 / 等级 / 备注（例如：M20，10.9级，热镀锌）",
+                    )}
                     onChange={(e) => update(item.id, { note: e.target.value })}
                   />
                 </div>

@@ -7,6 +7,8 @@ import { RfqForm } from "@/components/site/RfqForm";
 import { COMPANY } from "@/data/catalog";
 import { COMPANY_PHONE, COMPANY_PHONE_URI, COMPANY_WHATSAPP_URL } from "@/data/contact";
 import { useRfq } from "@/lib/rfq";
+import { priceList, priceItemSummary, familyLabel } from "@/data/pricelist";
+import { useLang } from "@/lib/i18n";
 import { useT } from "@/lib/i18n";
 
 export const Route = createFileRoute("/contact")({
@@ -34,6 +36,7 @@ export const Route = createFileRoute("/contact")({
 
 function Contact() {
   const t = useT();
+  const { lang } = useLang();
   const { items } = useRfq();
   const [tab, setTab] = useState(
     typeof window !== "undefined" && window.location.hash === "#bom" ? "bom" : "product",
@@ -44,7 +47,29 @@ function Contact() {
       ? items
           .map(
             (i) =>
-              `${t(i.name)} (${t(i.category)}) — ${i.spec.split(" · ").map((part) => part.split(": ").map((value) => t(value)).join(": ")).join(" · ")}${i.quantity ? ` — ${t("Quantity")}: ${i.quantity}` : ""}`,
+              `${
+                i.pricePosition
+                  ? familyLabel(
+                      priceList.find((r) => r.position === i.pricePosition)!,
+                      lang,
+                    )
+                  : t(i.name)
+              } (${t(i.category)}) — ${
+                i.pricePosition
+                  ? priceItemSummary(
+                      priceList.find((r) => r.position === i.pricePosition)!,
+                      lang,
+                    )
+                  : i.spec
+                      .split(" · ")
+                      .map((part) =>
+                        part
+                          .split(": ")
+                          .map((value) => t(value))
+                          .join(": "),
+                      )
+                      .join(" · ")
+              }${i.quantity ? ` — ${t("Quantity")}: ${i.quantity}` : ""}`,
           )
           .join("\n")
       : undefined;
@@ -63,7 +88,9 @@ function Contact() {
         )}
       >
         <Button asChild variant="outline">
-          <Link to="/rfq">{t("RFQ List", "询价清单")} ({items.length})</Link>
+          <Link to="/rfq">
+            {t("RFQ List", "询价清单")} ({items.length})
+          </Link>
         </Button>
       </PageHero>
 
@@ -74,7 +101,9 @@ function Contact() {
             <TabsTrigger value="bom">{t("BOM RFQ", "BOM清单询价")}</TabsTrigger>
             <TabsTrigger value="custom">{t("Custom Drawing", "定制图纸")}</TabsTrigger>
             <TabsTrigger value="project">{t("Project Inquiry", "项目询盘")}</TabsTrigger>
-            <TabsTrigger value="distributor">{t("Distributor Application", "经销商申请")}</TabsTrigger>
+            <TabsTrigger value="distributor">
+              {t("Distributor Application", "经销商申请")}
+            </TabsTrigger>
             <TabsTrigger value="general">{t("General Inquiry", "一般咨询")}</TabsTrigger>
           </TabsList>
 
@@ -93,13 +122,19 @@ function Contact() {
                 <RfqForm variant="bom" submitLabel={t("Upload BOM", "上传BOM清单")} />
               </TabsContent>
               <TabsContent value="custom">
-                <RfqForm variant="custom" submitLabel={t("Submit Technical Requirement", "提交技术需求")} />
+                <RfqForm
+                  variant="custom"
+                  submitLabel={t("Submit Technical Requirement", "提交技术需求")}
+                />
               </TabsContent>
               <TabsContent value="project">
                 <RfqForm variant="project" submitLabel={t("Submit Project RFQ", "提交项目询价")} />
               </TabsContent>
               <TabsContent value="distributor">
-                <RfqForm variant="distributor" submitLabel={t("Submit Distributor Application", "提交经销商申请")} />
+                <RfqForm
+                  variant="distributor"
+                  submitLabel={t("Submit Distributor Application", "提交经销商申请")}
+                />
               </TabsContent>
               <TabsContent value="general">
                 <RfqForm variant="general" submitLabel={t("Send Inquiry", "发送咨询")} />
@@ -113,14 +148,27 @@ function Contact() {
                 <p className="mt-2 text-muted-foreground">{t(COMPANY.address)}</p>
                 <p className="mt-2 text-muted-foreground">{COMPANY.email}</p>
                 <p className="mt-2 text-muted-foreground">
-                  {t("Phone", "电话")}: <a href={COMPANY_PHONE_URI} className="hover:text-primary">{COMPANY_PHONE}</a>
+                  {t("Phone", "电话")}:{" "}
+                  <a href={COMPANY_PHONE_URI} className="hover:text-primary">
+                    {COMPANY_PHONE}
+                  </a>
                 </p>
                 <p className="mt-2 text-muted-foreground">
-                  WhatsApp: <a href={COMPANY_WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-primary">{COMPANY_PHONE}</a>
+                  WhatsApp:{" "}
+                  <a
+                    href={COMPANY_WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-primary"
+                  >
+                    {COMPANY_PHONE}
+                  </a>
                 </p>
               </div>
               <div className="border border-border bg-card p-5 text-sm">
-                <p className="eyebrow mb-2">{t("Helpful for a fast quotation", "有助于快速报价的信息")}</p>
+                <p className="eyebrow mb-2">
+                  {t("Helpful for a fast quotation", "有助于快速报价的信息")}
+                </p>
                 <ul className="space-y-1 text-muted-foreground">
                   <li>· {t("Product type and quantity", "产品类型及数量")}</li>
                   <li>· {t("Diameter, length and thread", "直径、长度及螺纹规格")}</li>

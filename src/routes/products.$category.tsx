@@ -4,9 +4,12 @@ import { PageHero, Section } from "@/components/site/Section";
 import { ProductCard } from "@/components/site/ProductCard";
 import { RfqForm } from "@/components/site/RfqForm";
 import { categories, getCategory } from "@/data/catalog";
+import { PriceList } from "@/components/site/PriceList";
+import { validatePriceSearch } from "@/data/pricelist";
 import { useT } from "@/lib/i18n";
 
 export const Route = createFileRoute("/products/$category")({
+  validateSearch: validatePriceSearch,
   loader: ({ params }) => {
     const category = getCategory(params.category);
     if (!category) throw notFound();
@@ -28,7 +31,7 @@ export const Route = createFileRoute("/products/$category")({
         { property: "og:description", content: category.intro },
         { property: "og:type", content: "product.group" },
         { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: `/products/${params.category}` },
+        { property: "og:url", content: `/products/${params.category}` },
       ],
       links: [{ rel: "canonical", href: `/products/${params.category}` }],
       scripts: [
@@ -58,6 +61,8 @@ function CategoryPage() {
   const { category } = Route.useLoaderData();
   const others = categories.filter((c) => c.slug !== category.slug);
   const t = useT();
+  const search = Route.useSearch();
+  const navigate = Route.useNavigate();
 
   return (
     <>
@@ -70,6 +75,14 @@ function CategoryPage() {
         </Button>
       </PageHero>
 
+      <PriceList
+        category={category.slug}
+        search={search}
+        onSearch={(value) => {
+          void navigate({ search: value, replace: true, resetScroll: false });
+        }}
+      />
+
       <Section className="py-12">
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {category.products.map((p) => (
@@ -80,7 +93,11 @@ function CategoryPage() {
         </div>
       </Section>
 
-      <Section tone="muted" eyebrow={t("Specification Matrix", "规格对照表")} title={t("Product Family Overview", "产品系列概览")}>
+      <Section
+        tone="muted"
+        eyebrow={t("Specification Matrix", "规格对照表")}
+        title={t("Product Family Overview", "产品系列概览")}
+      >
         <div className="overflow-x-auto border border-border bg-card">
           <table className="w-full min-w-[640px] text-sm">
             <thead className="bg-secondary">
@@ -98,7 +115,9 @@ function CategoryPage() {
                   <td className="spec-value px-4 py-3 text-muted-foreground">
                     {p.specs.map((s) => `${t(s.label)}: ${t(s.value)}`).join(" · ")}
                   </td>
-                  <td className="px-4 py-3">{p.custom ? t("Custom", "非标定制") : t("Standard", "标准件")}</td>
+                  <td className="px-4 py-3">
+                    {p.custom ? t("Custom", "非标定制") : t("Standard", "标准件")}
+                  </td>
                   <td className="px-4 py-3 text-muted-foreground">
                     {p.applications.map((a) => t(a)).join(", ")}
                   </td>
@@ -115,7 +134,10 @@ function CategoryPage() {
         </p>
       </Section>
 
-      <Section eyebrow={t("RFQ", "询价")} title={`${t("Request a quotation for", "获取以下产品的报价")} ${t(category.short).toLowerCase()}`}>
+      <Section
+        eyebrow={t("RFQ", "询价")}
+        title={`${t("Request a quotation for", "获取以下产品的报价")} ${t(category.short).toLowerCase()}`}
+      >
         <div className="grid gap-8 lg:grid-cols-[1fr_320px]">
           <div className="border border-border bg-card p-6 md:p-8">
             <RfqForm variant="product" presetProducts={`${t("Category")}: ${t(category.name)}\n`} />
