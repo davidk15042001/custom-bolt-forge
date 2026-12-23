@@ -11,6 +11,7 @@ import { zhDict } from "@/data/i18n-dict";
 import { deDict } from "@/data/i18n-de";
 
 export type Lang = "en" | "zh" | "de";
+export const DEFAULT_LANG: Lang = "de";
 
 type LangContextValue = {
   lang: Lang;
@@ -18,14 +19,14 @@ type LangContextValue = {
 };
 
 const LangContext = createContext<LangContextValue>({
-  lang: "en",
+  lang: DEFAULT_LANG,
   setLang: () => {},
 });
 
 const STORAGE_KEY = "xjx-lang";
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
+  const [lang, setLangState] = useState<Lang>(DEFAULT_LANG);
 
   useEffect(() => {
     try {

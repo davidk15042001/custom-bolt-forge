@@ -1,7 +1,7 @@
 import { PriceOverview } from "@/components/site/PriceList";
 import { Button } from "@/components/ui/button";
 import { priceText } from "@/data/pricelist";
-import pdf from "@/assets/product-prices-eu.pdf.asset.json";
+import pdf from "@/assets/product-prices-contact.pdf.asset.json";
 import { useLang } from "@/lib/i18n";
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section } from "@/components/site/Section";
