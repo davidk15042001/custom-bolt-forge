@@ -16,7 +16,7 @@ import {
   priceRfqItem,
   type PriceSearch,
 } from "@/data/pricelist";
-import pdf from "@/assets/product-prices.pdf.asset.json";
+import pdf from "@/assets/product-prices-eu.pdf.asset.json";
 export function PriceList({
   category,
   search,

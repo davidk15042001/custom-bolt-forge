@@ -14,8 +14,8 @@ export const priceText = {
   en: {
     title: "Product prices & specifications",
     intro:
-      "Prices in EUR per 1,000 pieces, including delivery. Select an exact position for your quotation request.",
-    delivery: "Delivery included",
+      "Prices in EUR per 1,000 pieces, including delivery to Germany and the EU. Select an exact position for your quotation request.",
+    delivery: "Delivery to Germany & EU included",
     unit: "EUR / 1,000 pcs",
     search: "Search position, product, standard or size",
     all: "All specifications",
@@ -29,7 +29,7 @@ export const priceText = {
     next: "Next",
     results: "positions",
     notes:
-      "Material, strength grade and finish are not specified in this price list. Delivery destination and tax treatment are confirmed with your quotation. 1,000 pieces is the price unit, not a minimum order quantity.",
+      "Material, strength grade and finish are not specified in this price list. Delivery is included for Germany and the EU. Tax treatment is confirmed with your quotation. 1,000 pieces is the price unit, not a minimum order quantity.",
     source:
       "Some versions share the same dimensions but have different prices. Their original position numbers are preserved. Incomplete standard references are marked and must be confirmed.",
     incomplete: "Incomplete reference in source",
@@ -39,14 +39,14 @@ export const priceText = {
     browse: "View prices & variants",
     empty: "No matching positions.",
     scope: "Hex bolts, socket head cap screws, nuts, washers and spring washers.",
-    pricing: "Prices include delivery",
+    pricing: "Prices include delivery to Germany & EU",
     page: "Page",
   },
   de: {
     title: "Produktpreise & Spezifikationen",
     intro:
-      "Preise in EUR je 1.000 Stück, inklusive Lieferung. Wählen Sie eine konkrete Position für Ihre Angebotsanfrage.",
-    delivery: "Lieferung inklusive",
+      "Preise in EUR je 1.000 Stück, inklusive Lieferung nach Deutschland und in die EU. Wählen Sie eine konkrete Position für Ihre Angebotsanfrage.",
+    delivery: "Lieferung nach Deutschland & EU inklusive",
     unit: "EUR / 1.000 Stück",
     search: "Position, Produkt, Norm oder Größe suchen",
     all: "Alle Ausführungen",
@@ -60,7 +60,7 @@ export const priceText = {
     next: "Weiter",
     results: "Positionen",
     notes:
-      "Material, Festigkeitsklasse und Oberfläche sind in dieser Preisliste nicht angegeben. Lieferziel und steuerliche Behandlung werden im Angebot bestätigt. 1.000 Stück ist die Preiseinheit, keine Mindestbestellmenge.",
+      "Material, Festigkeitsklasse und Oberfläche sind in dieser Preisliste nicht angegeben. Die Lieferung nach Deutschland und in die EU ist inklusive. Die steuerliche Behandlung wird im Angebot bestätigt. 1.000 Stück ist die Preiseinheit, keine Mindestbestellmenge.",
     source:
       "Einige Ausführungen haben gleiche Maße, aber unterschiedliche Preise. Die ursprünglichen Positionsnummern bleiben erhalten. Unvollständige Normangaben sind gekennzeichnet und müssen bestätigt werden.",
     incomplete: "Unvollständige Normangabe in der Quelle",
@@ -70,13 +70,13 @@ export const priceText = {
     browse: "Preise & Varianten ansehen",
     empty: "Keine passenden Positionen.",
     scope: "Sechskantschrauben, Innensechskantschrauben, Muttern, Unterlegscheiben und Federringe.",
-    pricing: "Preise inklusive Lieferung",
+    pricing: "Preise inklusive Lieferung nach Deutschland & EU",
     page: "Seite",
   },
   zh: {
     title: "产品价格与规格",
-    intro: "价格以欧元计，每1,000件，包含配送。选择具体项目以申请报价。",
-    delivery: "包含配送",
+    intro: "价格以欧元计，每1,000件，包含德国及欧盟配送。选择具体项目以申请报价。",
+    delivery: "包含德国及欧盟配送",
     unit: "欧元 / 1,000件",
     search: "搜索编号、产品、标准或尺寸",
     all: "所有规格",
@@ -90,7 +90,7 @@ export const priceText = {
     next: "下一页",
     results: "项",
     notes:
-      "此价格表未注明材质、强度等级和表面处理。配送目的地及税务处理将在报价中确认。1,000件是计价单位，并非最低订购量。",
+      "此价格表未注明材质、强度等级和表面处理。包含德国及欧盟配送，税务处理将在报价中确认。1,000件是计价单位，并非最低订购量。",
     source: "部分型号尺寸相同但价格不同，保留原始编号。不完整的标准标注已标记，须进一步确认。",
     incomplete: "原文件标准标注不完整",
     image: "产品示意图",
@@ -99,7 +99,7 @@ export const priceText = {
     browse: "查看价格与规格",
     empty: "没有匹配的项目。",
     scope: "六角螺栓、内六角螺钉、螺母、平垫圈和弹簧垫圈。",
-    pricing: "价格包含配送",
+    pricing: "价格包含德国及欧盟配送",
     page: "页",
   },
 };

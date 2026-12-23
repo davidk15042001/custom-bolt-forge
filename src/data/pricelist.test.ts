@@ -7,8 +7,14 @@ import {
   priceRfqItem,
   incompleteReference,
   priceItemSummary,
+  priceText,
 } from "./pricelist";
 describe("uploaded prices and specifications", () => {
+  test("delivery scope is Germany and the EU in all languages", () => {
+    assert.equal(priceText.de.delivery, "Lieferung nach Deutschland & EU inklusive");
+    assert.equal(priceText.en.delivery, "Delivery to Germany & EU included");
+    assert.equal(priceText.zh.delivery, "包含德国及欧盟配送");
+  });
   test("all 726 source positions are retained independently", () => {
     assert.equal(priceList.length, 726);
     assert.equal(new Set(priceList.map((r) => r.position)).size, 726);
@@ -19,7 +25,7 @@ describe("uploaded prices and specifications", () => {
     assert.equal(r.length, "8");
     assert.equal(r.priceCents, 804);
     assert.equal(formatPrice(r.priceCents, "de"), "8,04 €");
-    assert.match(priceItemSummary(r, "de"), /Lieferung inklusive/);
+    assert.match(priceItemSummary(r, "de"), /Lieferung nach Deutschland & EU inklusive/);
     assert.ok(!("quantity" in priceRfqItem(r)));
   });
   test("each product is assigned to its existing category", () => {
