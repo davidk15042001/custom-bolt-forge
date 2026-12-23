@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 
 const options: { value: Lang; label: string }[] = [
   { value: "en", label: "EN" },
+  { value: "de", label: "DE" },
   { value: "zh", label: "中文" },
 ];
 

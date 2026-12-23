@@ -8,8 +8,9 @@ import {
   type ReactNode,
 } from "react";
 import { zhDict } from "@/data/i18n-dict";
+import { deDict } from "@/data/i18n-de";
 
-export type Lang = "en" | "zh";
+export type Lang = "en" | "zh" | "de";
 
 type LangContextValue = {
   lang: Lang;
@@ -29,14 +30,14 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     try {
       const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored === "zh" || stored === "en") setLangState(stored);
+      if (stored === "zh" || stored === "en" || stored === "de") setLangState(stored);
     } catch {
       /* ignore */
     }
   }, []);
 
   useEffect(() => {
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
   }, [lang]);
 
   const setLang = useCallback((l: Lang) => {
@@ -66,6 +67,7 @@ export function useT() {
   const { lang } = useLang();
   return useCallback(
     (en: string, zh?: string) => {
+      if (lang === "de") return deDict[en] ?? en;
       if (lang !== "zh") return en;
       return zh ?? zhDict[en] ?? en;
     },
@@ -75,6 +77,7 @@ export function useT() {
 
 /** Translate a data string (catalog content) via the dictionary. */
 export function translate(lang: Lang, en: string) {
+  if (lang === "de") return deDict[en] ?? en;
   if (lang !== "zh") return en;
   return zhDict[en] ?? en;
 }

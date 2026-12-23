@@ -53,7 +53,7 @@ export function SiteHeader() {
   const productItems: NavItem[] = [
     { label: t("All Products", "全部产品"), to: "/products" },
     ...categories.map((c) => ({
-      label: c.short,
+      label: t(c.short),
       to: "/products/$category",
       params: { category: c.slug },
     })),
@@ -61,7 +61,7 @@ export function SiteHeader() {
   const industryItems: NavItem[] = [
     { label: t("All Industries", "全部行业"), to: "/industries" },
     ...industries.slice(0, 7).map((i) => ({
-      label: i.name,
+      label: t(i.name),
       to: "/industries/$slug",
       params: { slug: i.slug },
     })),

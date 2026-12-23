@@ -49,7 +49,7 @@ export function ChatWidget({
     setInput("");
     setBusy(true);
     try {
-      const res = await send({ data: { lang, messages: next.slice(-20) } });
+      const res = await send({ data: { lang: lang === "de" ? "en" : lang, messages: next.slice(-20) } });
       const errorText =
         res.error === "rate_limit"
           ? t("Too many requests, please try again shortly.", "请求过于频繁，请稍后再试。")
