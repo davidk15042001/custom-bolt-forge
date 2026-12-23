@@ -102,7 +102,7 @@ export function SiteHeader() {
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3">
           <Link to="/" className="flex items-center gap-3">
             <span className="flex h-9 w-9 items-center justify-center bg-primary text-primary-foreground">
-              <span className="font-display text-lg font-bold">X</span>
+              <span className="font-display text-lg font-bold">{t("X")}</span>
             </span>
             <span className="leading-tight">
               <span className="block font-display text-lg font-bold tracking-tight">
@@ -112,7 +112,7 @@ export function SiteHeader() {
             </span>
           </Link>
 
-          <nav className="ml-auto hidden items-center xl:flex">
+          <nav className="ml-auto hidden items-center 2xl:flex">
             <NavDropdown label={t("Products", "产品中心")} items={productItems} />
             <NavDropdown label={t("Industries", "应用行业")} items={industryItems} />
             <NavDropdown label={t("Custom Manufacturing", "非标定制")} items={customLinkDefs.map((c) => ({ label: t(c.en, c.zh), to: c.to }))} />
@@ -128,7 +128,7 @@ export function SiteHeader() {
             ))}
           </nav>
 
-          <div className="ml-auto flex items-center gap-2 xl:ml-0">
+          <div className="ml-auto flex items-center gap-2 2xl:ml-0">
             <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
               <Link to="/rfq">
                 <ClipboardList className="h-4 w-4" />
@@ -140,7 +140,7 @@ export function SiteHeader() {
             </Button>
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="outline" size="icon" className="xl:hidden">
+                <Button variant="outline" size="icon" className="2xl:hidden" aria-label={t("Open navigation", "打开导航")}>
                   <Menu className="h-5 w-5" />
                 </Button>
               </SheetTrigger>

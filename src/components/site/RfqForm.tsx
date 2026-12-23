@@ -109,11 +109,9 @@ export function RfqForm({
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label={t("Buyer type", "采购类型")}>
               <select name="buyerType" className={selectClass} defaultValue="">
-                <option value="" disabled>
-                  Select
-                </option>
+                <option value="" disabled>{t("Select")}</option>
                 {buyerTypes.map((b) => (
-                  <option key={b}>{b}</option>
+                  <option key={b} value={b}>{t(b)}</option>
                 ))}
               </select>
             </Field>
@@ -132,12 +130,12 @@ export function RfqForm({
               <select name="category" className={selectClass} defaultValue="">
                 <option value="">{t("Select", "请选择")}</option>
                 {categories.map((c) => (
-                  <option key={c.slug}>{c.short}</option>
+                  <option key={c.slug} value={c.short}>{t(c.short)}</option>
                 ))}
               </select>
             </Field>
             <Field label={t("Diameter", "直径")}>
-              <Input name="diameter" placeholder="e.g. M20" maxLength={40} />
+              <Input name="diameter" placeholder={t("e.g. M20")} maxLength={40} />
             </Field>
             <Field label={t("Length", "长度")}>
               <Input name="length" maxLength={40} />
@@ -146,7 +144,7 @@ export function RfqForm({
               <Input name="thread" maxLength={40} />
             </Field>
             <Field label={t("Grade", "强度等级")}>
-              <Input name="grade" placeholder="e.g. 10.9" maxLength={40} />
+              <Input name="grade" placeholder={t("e.g. 10.9")} maxLength={40} />
             </Field>
             <Field label={t("Material", "材质")}>
               <Input name="material" maxLength={60} />
@@ -238,16 +236,19 @@ export function RfqForm({
                   : t("Attachments (RFQ, BOM, drawing, image)", "附件（询价单、BOM、图纸、图片）")
             }
           >
-            <Input
-              type="file"
-              name="files"
-              multiple
-              accept={accepts[variant]}
-              onChange={(e) =>
-                setFileNames(Array.from(e.target.files ?? []).map((f) => f.name).slice(0, 10))
-              }
-              className="file:mr-3 file:border-0 file:bg-secondary file:px-3 file:py-1 file:text-xs"
-            />
+            <label className="relative flex min-h-9 min-w-0 cursor-pointer items-center gap-3 border border-input bg-background px-3 py-2 text-sm focus-within:ring-2 focus-within:ring-ring">
+              <span className="shrink-0 bg-secondary px-3 py-1 text-xs font-medium">{t("Choose files", "选择文件")}</span>
+              <span className="min-w-0 truncate text-xs text-muted-foreground">{fileNames.length ? fileNames.join(", ") : t("No files selected", "未选择文件")}</span>
+              <input
+                type="file"
+                name="files"
+                aria-label={t("Choose files", "选择文件")}
+                multiple
+                accept={accepts[variant]}
+                onChange={(e) => setFileNames(Array.from(e.target.files ?? []).map((f) => f.name).slice(0, 10))}
+                className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+              />
+            </label>
           </Field>
           {fileNames.length > 0 && (
             <ul className="spec-value space-y-1 text-xs text-muted-foreground">

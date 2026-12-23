@@ -60,7 +60,7 @@ function IndustryPage() {
 
       <Section tone="muted" eyebrow={t("RFQ", "询价")} title={t(industry.cta)}>
         <div className="border border-border bg-card p-6 md:p-8">
-          <RfqForm variant="project" submitLabel={t(industry.cta)} presetProducts={`Industry: ${industry.name}\n`} />
+          <RfqForm variant="project" submitLabel={t(industry.cta)} presetProducts={`${t("Industry")}: ${t(industry.name)}\n`} />
         </div>
       </Section>
 

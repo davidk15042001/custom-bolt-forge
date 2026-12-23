@@ -112,7 +112,7 @@ export function SiteFooter() {
           </p>
           <p className="mt-1">
             {t("Unified social credit code", "统一社会信用代码")} {COMPANY.creditCode} ·{" "}
-            {t("Established", "成立时间")} {COMPANY.established}
+            {t("Established", "成立时间")} {t(COMPANY.established)}
           </p>
           <div className="mt-4 flex flex-wrap gap-4">
             <Link to="/legal/$doc" params={{ doc: "privacy" }} className="hover:text-safety">

@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section } from "@/components/site/Section";
@@ -36,40 +37,36 @@ const scope = [
 ];
 
 function Wholesale() {
+  const t = useT();
   return (
     <>
       <PageHero
-        eyebrow="Wholesale"
-        title="Fastener Supply for Distributors, Importers and Industrial Buyers"
-        intro="Request quotations across the full portfolio — from a single specification to a complete mixed purchasing list."
+        eyebrow={t("Wholesale")}
+        title={t("Fastener Supply for Distributors, Importers and Industrial Buyers")}
+        intro={t("Request quotations across the full portfolio — from a single specification to a complete mixed purchasing list.")}
       >
         <Button asChild>
-          <Link to="/wholesale" hash="form">
-            Request Wholesale Quote
-          </Link>
+          <Link to="/wholesale" hash="form">{t("Request Wholesale Quote")}</Link>
         </Button>
         <Button asChild variant="outline">
-          <Link to="/products">Browse Products</Link>
+          <Link to="/products">{t("Browse Products")}</Link>
         </Button>
       </PageHero>
 
-      <Section eyebrow="Scope" title="What you can request a quotation for">
+      <Section eyebrow={t("Scope")} title={t("What you can request a quotation for")}>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {scope.map((s) => (
             <div key={s} className="rule-accent border border-border bg-card p-5 font-medium">
-              {s}
+              {t(s)}
             </div>
           ))}
         </div>
-        <p className="mt-6 max-w-3xl text-sm text-muted-foreground">
-          Packaging, documentation, commercial terms and delivery arrangements are confirmed per
-          requirement. Provide the specifications you have and our team will clarify the rest.
-        </p>
+        <p className="mt-6 max-w-3xl text-sm text-muted-foreground">{t("Packaging, documentation, commercial terms and delivery arrangements are confirmed per requirement. Provide the specifications you have and our team will clarify the rest.")}</p>
       </Section>
 
-      <Section id="form" tone="muted" eyebrow="Wholesale RFQ" title="Request Wholesale Pricing">
+      <Section id="form" tone="muted" eyebrow={t("Wholesale RFQ")} title={t("Request Wholesale Pricing")}>
         <div className="border border-border bg-card p-6 md:p-10">
-          <RfqForm variant="product" submitLabel="Submit RFQ" />
+          <RfqForm variant="product" submitLabel={t("Submit RFQ")} />
         </div>
       </Section>
     </>

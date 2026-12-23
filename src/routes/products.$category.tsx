@@ -118,7 +118,7 @@ function CategoryPage() {
       <Section eyebrow={t("RFQ", "询价")} title={`${t("Request a quotation for", "获取以下产品的报价")} ${t(category.short).toLowerCase()}`}>
         <div className="grid gap-8 lg:grid-cols-[1fr_320px]">
           <div className="border border-border bg-card p-6 md:p-8">
-            <RfqForm variant="product" presetProducts={`Category: ${category.name}\n`} />
+            <RfqForm variant="product" presetProducts={`${t("Category")}: ${t(category.name)}\n`} />
           </div>
           <aside className="space-y-4">
             <div className="border border-border bg-card p-5">

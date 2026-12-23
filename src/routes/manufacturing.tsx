@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section } from "@/components/site/Section";
@@ -38,47 +39,38 @@ const stages = [
 ];
 
 function Manufacturing() {
+  const t = useT();
   return (
     <>
       <PageHero
-        eyebrow="Capability"
-        title="Manufacturing Capability"
-        intro="Supply covers standard catalogue products alongside drawing-based production for special and large-diameter components."
+        eyebrow={t("Capability")}
+        title={t("Manufacturing Capability")}
+        intro={t("Supply covers standard catalogue products alongside drawing-based production for special and large-diameter components.")}
       >
         <Button asChild>
-          <Link to="/contact">Discuss Your Requirement</Link>
+          <Link to="/contact">{t("Discuss Your Requirement")}</Link>
         </Button>
       </PageHero>
 
-      <Section eyebrow="Process Stages" title="Production sequence">
+      <Section eyebrow={t("Process Stages")} title={t("Production sequence")}>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {stages.map((s, i) => (
             <div key={s} className="border border-border bg-card p-5">
               <p className="spec-value text-sm text-muted-foreground">
                 {String(i + 1).padStart(2, "0")}
               </p>
-              <p className="mt-1 font-semibold">{s}</p>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Applied according to the confirmed product specification — contact us for details of
-                a specific process.
-              </p>
+              <p className="mt-1 font-semibold">{t(s)}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{t("Applied according to the confirmed product specification — contact us for details of a specific process.")}</p>
             </div>
           ))}
         </div>
-        <p className="mt-6 max-w-3xl text-sm text-muted-foreground">
-          Equipment lists, capacities and process certifications are shared on request once the
-          product requirement is defined. We do not publish figures that have not been confirmed.
-        </p>
+        <p className="mt-6 max-w-3xl text-sm text-muted-foreground">{t("Equipment lists, capacities and process certifications are shared on request once the product requirement is defined. We do not publish figures that have not been confirmed.")}</p>
       </Section>
 
-      <Section tone="muted" eyebrow="Heavy & Large-Diameter" title="Large fastener manufacturing">
-        <p className="max-w-3xl text-muted-foreground">
-          Custom bolts are handled in an M30 to M120 category for heavy industrial applications.
-          Production quantity, dimensions and finishing are agreed case by case against your
-          drawing.
-        </p>
+      <Section tone="muted" eyebrow={t("Heavy & Large-Diameter")} title={t("Large fastener manufacturing")}>
+        <p className="max-w-3xl text-muted-foreground">{t("Custom bolts are handled in an M30 to M120 category for heavy industrial applications. Production quantity, dimensions and finishing are agreed case by case against your drawing.")}</p>
         <Button asChild className="mt-6">
-          <Link to="/custom-manufacturing">Custom Manufacturing</Link>
+          <Link to="/custom-manufacturing">{t("Custom Manufacturing")}</Link>
         </Button>
       </Section>
     </>

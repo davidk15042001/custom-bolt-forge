@@ -137,7 +137,7 @@ function Home() {
       <section className="relative overflow-hidden bg-graphite text-graphite-foreground">
         <img
           src={heroImg}
-          alt="Heavy industrial hex bolts and nuts on a dark steel surface"
+          alt={t("Heavy industrial hex bolts and nuts on a dark steel surface")}
           width={1600}
           height={1104}
           className="absolute inset-0 h-full w-full object-cover opacity-35"
@@ -295,7 +295,7 @@ function Home() {
           </div>
           <img
             src={largeBoltImg}
-            alt="Large diameter forged industrial bolt in a factory"
+            alt={t("Large diameter forged industrial bolt in a factory")}
             loading="lazy"
             width={1200}
             height={800}
@@ -333,7 +333,7 @@ function Home() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <img
             src={solarImg}
-            alt="Stainless steel solar mounting clamps and bolts on a photovoltaic structure"
+            alt={t("Stainless steel solar mounting clamps and bolts on a photovoltaic structure")}
             loading="lazy"
             width={1200}
             height={800}
@@ -380,7 +380,7 @@ function Home() {
         <div className="grid gap-10 lg:grid-cols-2">
           <img
             src={drawingImg}
-            alt="Technical drawing with dimension lines beside machined fastener components"
+            alt={t("Technical drawing with dimension lines beside machined fastener components")}
             loading="lazy"
             width={1200}
             height={800}

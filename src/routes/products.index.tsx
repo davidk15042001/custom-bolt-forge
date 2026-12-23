@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { categories } from "@/data/catalog";
 import { useT } from "@/lib/i18n";
+import { catalogSearchText } from "@/lib/catalog-search";
 
 export const Route = createFileRoute("/products/")({
   head: () => ({
@@ -54,9 +55,7 @@ function ProductsIndex() {
       .map((c) => ({
         category: c,
         products: c.products.filter((p) => {
-          const hay = `${p.name} ${p.summary} ${c.name} ${p.specs
-            .map((s) => s.value)
-            .join(" ")} ${p.applications.join(" ")}`.toLowerCase();
+          const hay = catalogSearchText(p, c, t);
           if (q && !hay.includes(q)) return false;
           if (type === "custom" && !p.custom) return false;
           if (type === "standard" && p.custom) return false;
@@ -65,7 +64,7 @@ function ProductsIndex() {
         }),
       }))
       .filter((g) => g.products.length > 0);
-  }, [query, cat, type, filter]);
+  }, [query, cat, type, filter, t]);
 
   const total = results.reduce((n, g) => n + g.products.length, 0);
 

@@ -44,7 +44,7 @@ function Contact() {
       ? items
           .map(
             (i) =>
-              `${i.name} (${i.category}) — ${i.spec}${i.quantity ? ` — Qty: ${i.quantity}` : ""}`,
+              `${t(i.name)} (${t(i.category)}) — ${i.spec.split(" · ").map((part) => part.split(": ").map((value) => t(value)).join(": ")).join(" · ")}${i.quantity ? ` — ${t("Quantity")}: ${i.quantity}` : ""}`,
           )
           .join("\n")
       : undefined;
@@ -110,7 +110,7 @@ function Contact() {
               <div className="border border-border bg-card p-5 text-sm">
                 <p className="eyebrow mb-2">{t("Company", "公司信息")}</p>
                 <p className="font-semibold">{COMPANY.name}</p>
-                <p className="mt-2 text-muted-foreground">{COMPANY.address}</p>
+                <p className="mt-2 text-muted-foreground">{t(COMPANY.address)}</p>
                 <p className="mt-2 text-muted-foreground">{COMPANY.email}</p>
                 <p className="mt-2 text-muted-foreground">
                   {t("Phone", "电话")}: <a href={COMPANY_PHONE_URI} className="hover:text-primary">{COMPANY_PHONE}</a>

@@ -1,6 +1,3 @@
-import { useState } from "react";
-import { MessageCircle } from "lucide-react";
-import { ChatWidget } from "@/components/site/ChatWidget";
 import { useT } from "@/lib/i18n";
 import { COMPANY_WHATSAPP_URL } from "@/data/contact";
 
@@ -15,7 +12,6 @@ function WhatsAppIcon({ className }: { className?: string }) {
 
 export function FloatingActions() {
   const t = useT();
-  const [chatOpen, setChatOpen] = useState(false);
 
   const waText = encodeURIComponent(
     t(
@@ -36,16 +32,7 @@ export function FloatingActions() {
         >
           <WhatsAppIcon className="h-6 w-6" />
         </a>
-        <button
-          type="button"
-          onClick={() => setChatOpen((v) => !v)}
-          aria-label={t("Open sales assistant", "打开在线客服")}
-          className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105"
-        >
-          <MessageCircle className="h-6 w-6" />
-        </button>
       </div>
-      <ChatWidget open={chatOpen} onOpenChange={setChatOpen} />
     </>
   );
 }

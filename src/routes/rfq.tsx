@@ -72,9 +72,9 @@ function RfqPage() {
               <div key={item.id} className="border border-border bg-card p-5">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
-                    <p className="eyebrow">{item.category}</p>
-                    <h2 className="text-lg font-semibold">{item.name}</h2>
-                    <p className="spec-value mt-1 text-xs text-muted-foreground">{item.spec}</p>
+                    <p className="eyebrow">{t(item.category)}</p>
+                    <h2 className="text-lg font-semibold">{t(item.name)}</h2>
+                    <p className="spec-value mt-1 text-xs text-muted-foreground">{item.spec.split(" · ").map((part) => part.split(": ").map((value) => t(value)).join(": ")).join(" · ")}</p>
                   </div>
                   <Button variant="ghost" size="icon" onClick={() => remove(item.id)}>
                     <Trash2 className="h-4 w-4" />

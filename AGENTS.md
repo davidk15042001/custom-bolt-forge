@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep company telephone and WhatsApp details in `src/data/contact.ts` and reuse them in UI and chatbot prompts to prevent inconsistent contact destinations.
+- Keep LanguageProvider in the root shell so regular routes and error/not-found screens share the selected language.

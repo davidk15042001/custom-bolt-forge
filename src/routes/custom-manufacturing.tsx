@@ -117,7 +117,7 @@ function CustomManufacturing() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 lg:grid-cols-2">
           <img
             src={largeBoltImg}
-            alt="Large diameter custom bolt on a machining table"
+            alt={t("Large diameter custom bolt on a machining table")}
             loading="lazy"
             width={1200}
             height={800}
@@ -163,7 +163,7 @@ function CustomManufacturing() {
           <aside>
             <img
               src={drawingImg}
-              alt="Engineering drawing with dimension lines and machined fastener"
+              alt={t("Engineering drawing with dimension lines and machined fastener")}
               loading="lazy"
               width={1200}
               height={800}
