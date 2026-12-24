@@ -461,3 +461,40 @@ export const zhDict: Record<string, string> = {
   "Product type, diameter, length, thread, grade, material, surface treatment, standard or drawing, and quantity. Provide what you have — missing details are clarified during technical review.":
     "产品类型、直径、长度、螺纹、强度等级、材质、表面处理、执行标准或图纸以及数量。请提供您已有的信息——缺失的细节将在技术评审阶段进一步确认。",
 };
+
+Object.assign(zhDict, {
+  "Hex bolts — DIN 933 / ISO 4017": "六角螺栓 — DIN 933 / ISO 4017",
+  "Socket head cap screws — DIN 912 / ISO 4762": "内六角螺钉 — DIN 912 / ISO 4762",
+  "Stainless steel 304 / A2 / 1.4301": "不锈钢 304 / A2 / 1.4301",
+  "DIN 933 / ISO 4017": "DIN 933 / ISO 4017",
+  "DIN 912 / ISO 4762": "DIN 912 / ISO 4762",
+  "Schweißmutter, Sechskant (DIN 929)": "六角焊接螺母 (DIN 929)",
+  "Sechskantmutter DIN 934": "六角螺母 DIN 934",
+  "Sechskantmutter, extra hoch (GB 6175)": "加高六角螺母 (GB 6175)",
+  "Käfigmutter": "笼式螺母",
+  "Sechskantmutter, hohe Form (GB 6170)": "高型六角螺母 (GB 6170)",
+  "Sechskantmutter Linksgewinde": "左旋六角螺母",
+  "Schweißmutter, Vierkant (GB 928)": "方形焊接螺母 (GB 928)",
+  "": "",
+  "Rändelmutter, flach gerändert (DIN 178801)": "扁平滚花螺母 (DIN 178801)",
+  "Kronenmutter (GB 6181)": "开槽螺母 (GB 6181)",
+  "Sechskantmutter mit Flansch DIN 6923": "六角法兰螺母 DIN 6923",
+  "Sechskantmutter mit Flansch, ohne Verzahnung (DI": "无齿六角法兰螺母 (DI…",
+  "Sechskantmutter mit Flansch, selbstsichernd DIN": "自锁六角法兰螺母 DIN…",
+  "Rändelmutter, konisch": "锥形滚花螺母",
+  "Hutmutter DIN 1587": "盖形螺母 DIN 1587",
+  "Sechskantmutter Feingewinde (DIN 934)": "细牙六角螺母 (DIN 934)",
+  "Hutmutter Feingewinde (DIN 1587)": "细牙盖形螺母 (DIN 1587)",
+  "Flache Sechskantmutter Feingewinde (DIN 439)": "细牙薄六角螺母 (DIN 439)",
+  "Flache Sechskantmutter DIN 439": "薄六角螺母 DIN 439",
+  "Flügelmutter DIN 315": "蝶形螺母 DIN 315",
+  "Sechskantmutter, metallisch sichernd (GB 6184)": "全金属锁紧螺母 (GB 6184)",
+  "Unterlegscheibe DIN 125": "平垫圈 DIN 125",
+  "Unterlegscheibe DIN 9021": "大垫圈 DIN 9021"
+});
+
+Object.assign(zhDict, {"Current stainless steel 304 / A2 catalogue: bolts, nuts, washers and spring washers.": "当前不锈钢304 / A2产品目录：螺栓、螺母、垫圈和弹簧垫圈。", "Stainless steel 304 / A2 bolts, nuts, washers and spring washers for distributors, manufacturers and project buyers.": "为经销商、制造商及项目采购方提供不锈钢304 / A2螺栓、螺母、垫圈和弹簧垫圈。"});
+
+Object.assign(zhDict, {"Hex weld nut (DIN 929)": "六角焊接螺母 (DIN 929)", "Hex nut DIN 934": "六角螺母 DIN 934", "Extra-high hex nut (GB 6175)": "加高六角螺母 (GB 6175)", "Cage nut": "笼式螺母", "High hex nut (GB 6170)": "高型六角螺母 (GB 6170)", "Left-hand thread hex nut": "左旋六角螺母", "Square weld nut (GB 928)": "方形焊接螺母 (GB 928)", "": "", "Flat knurled nut (DIN 178801)": "扁平滚花螺母 (DIN 178801)", "Castellated nut (GB 6181)": "开槽螺母 (GB 6181)", "Hex flange nut DIN 6923": "六角法兰螺母 DIN 6923", "Non-serrated hex flange nut (DI…": "无齿六角法兰螺母 (DI…", "Self-locking hex flange nut DIN…": "自锁六角法兰螺母 DIN…", "Conical knurled nut": "锥形滚花螺母", "Cap nut DIN 1587": "盖形螺母 DIN 1587", "Fine-thread hex nut (DIN 934)": "细牙六角螺母 (DIN 934)", "Fine-thread cap nut (DIN 1587)": "细牙盖形螺母 (DIN 1587)", "Fine-thread thin hex nut (DIN 439)": "细牙薄六角螺母 (DIN 439)", "Thin hex nut DIN 439": "薄六角螺母 DIN 439", "Wing nut DIN 315": "蝶形螺母 DIN 315", "All-metal lock nut (GB 6184)": "全金属锁紧螺母 (GB 6184)", "Flat washer DIN 125": "平垫圈 DIN 125", "Large-series washer DIN 9021": "大垫圈 DIN 9021"});
+
+Object.assign(zhDict, {"Hex weld nut (DIN 929)": "六角焊接螺母 (DIN 929)", "Hex nut DIN 934": "六角螺母 DIN 934", "Extra-high hex nut (GB 6175)": "加高六角螺母 (GB 6175)", "Cage nut": "笼式螺母", "High hex nut (GB 6170)": "高型六角螺母 (GB 6170)", "Left-hand thread hex nut": "左旋六角螺母", "Square weld nut (GB 928)": "方形焊接螺母 (GB 928)", "Square nut DIN 557": "方螺母 DIN 557", "Nylon insert cap nut DIN 986": "尼龙嵌件盖形螺母 DIN 986", "Nylon insert lock nut DIN 985": "尼龙锁紧螺母 DIN 985", "Half-hex knurled nut (DIN 178806)": "半六角滚花螺母 (DIN 178806)", "Flat knurled nut (DIN 178801)": "扁平滚花螺母 (DIN 178801)", "Castellated nut (GB 6181)": "开槽螺母 (GB 6181)", "Hex flange nut DIN 6923": "六角法兰螺母 DIN 6923", "Non-serrated hex flange nut (DI…": "无齿六角法兰螺母 (DI…", "Self-locking hex flange nut DIN…": "自锁六角法兰螺母 DIN…", "Conical knurled nut": "锥形滚花螺母", "Cap nut DIN 1587": "盖形螺母 DIN 1587", "Fine-thread hex nut (DIN 934)": "细牙六角螺母 (DIN 934)", "Fine-thread cap nut (DIN 1587)": "细牙盖形螺母 (DIN 1587)", "Fine-thread thin hex nut (DIN 439)": "细牙薄六角螺母 (DIN 439)", "Thin hex nut DIN 439": "薄六角螺母 DIN 439", "Wing nut DIN 315": "蝶形螺母 DIN 315", "All-metal lock nut (GB 6184)": "全金属锁紧螺母 (GB 6184)", "Flat washer DIN 125": "平垫圈 DIN 125", "Spring washer (GB 93 / DIN 127)": "弹簧垫圈 (GB 93 / DIN 127)", "Large-series washer DIN 9021": "大垫圈 DIN 9021"});

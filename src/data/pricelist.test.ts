@@ -10,27 +10,27 @@ import {
   priceText,
 } from "./pricelist";
 describe("uploaded prices and specifications", () => {
-  test("delivery scope is Germany and the EU in all languages", () => {
-    assert.equal(priceText.de.delivery, "Lieferung nach Deutschland & EU inklusive");
-    assert.equal(priceText.en.delivery, "Delivery to Germany & EU included");
-    assert.equal(priceText.zh.delivery, "包含德国及欧盟配送");
+  test("delivery scope is DDP Germany in all languages", () => {
+    assert.equal(priceText.de.delivery, "DDP Deutschland inklusive");
+    assert.equal(priceText.en.delivery, "DDP Germany included");
+    assert.equal(priceText.zh.delivery, "包含德国DDP配送");
   });
-  test("all 726 source positions are retained independently", () => {
-    assert.equal(priceList.length, 726);
-    assert.equal(new Set(priceList.map((r) => r.position)).size, 726);
+  test("all 866 source positions are retained independently", () => {
+    assert.equal(priceList.length, 866);
+    assert.equal(new Set(priceList.map((r) => r.position)).size, 866);
   });
-  test("hex bolt M4 × 8 costs EUR 8.04 per 1000, with delivery", () => {
+  test("hex bolt M4 × 8 costs EUR 7.38 per 1000, with delivery", () => {
     const r = priceList.find((r) => r.position === 1)!;
     assert.equal(r.size, "M4");
     assert.equal(r.length, "8");
-    assert.equal(r.priceCents, 804);
-    assert.equal(formatPrice(r.priceCents, "de"), "8,04 €");
-    assert.match(priceItemSummary(r, "de"), /Lieferung nach Deutschland & EU inklusive/);
+    assert.equal(r.priceCents, 738);
+    assert.equal(formatPrice(r.priceCents, "de"), "7,38 €");
+    assert.match(priceItemSummary(r, "de"), /DDP Deutschland inklusive/);
     assert.ok(!("quantity" in priceRfqItem(r)));
   });
   test("each product is assigned to its existing category", () => {
-    assert.equal(filterPrices("bolts", {}, "de").length, 445);
-    assert.equal(filterPrices("nuts", {}, "de").length, 218);
+    assert.equal(filterPrices("bolts", {}, "de").length, 581);
+    assert.equal(filterPrices("nuts", {}, "de").length, 222);
     assert.equal(filterPrices("anchor-bolts", {}, "de").length, 63);
   });
   test("German search and exact dimensions work", () => {
@@ -39,6 +39,16 @@ describe("uploaded prices and specifications", () => {
         .length,
       14,
     );
+  });
+  test("source weights and unit prices are retained", () => {
+    assert.equal(priceList[0]?.weightKg, 1.74);
+    assert.equal(priceList[0]?.unitPrice, 0.0074);
+    assert.equal(priceList[0]?.pricePerKg, 4.24);
+    assert.equal(priceList.find((r) => r.position === 198)?.priceCents, 100916);
+    assert.equal(priceList.find((r) => r.position === 681)?.priceCents, 1443);
+    assert.ok(priceList.every((r) => r.standard && (!r.length || /^\d+$/.test(r.length))));
+    assert.equal(priceList.every((r) => r.material === "304 / A2 / 1.4301"), true);
+    assert.equal(priceList.at(-1)?.priceCents, 71379);
   });
   test("dimensions embedded in source category are preserved", () => {
     assert.equal(priceList.find((r) => r.position === 813)?.size, "Φ10*20*1.5");

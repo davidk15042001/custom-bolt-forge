@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section } from "@/components/site/Section";
 import { ProductCard } from "@/components/site/ProductCard";
@@ -12,7 +12,10 @@ export const Route = createFileRoute("/products/$category")({
   validateSearch: validatePriceSearch,
   loader: ({ params }) => {
     const category = getCategory(params.category);
-    if (!category) throw notFound();
+    if (!category) {
+      if (["threaded-rods", "expansion-anchors", "self-drilling-screws", "pins-rivets", "solar-fasteners", "custom-fasteners"].includes(params.category)) throw redirect({ to: "/products", statusCode: 301 });
+      throw notFound();
+    }
     return { category };
   },
   head: ({ loaderData, params }) => {

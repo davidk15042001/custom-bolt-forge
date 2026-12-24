@@ -752,3 +752,40 @@ export const deDict: Record<string, string> = {
   "Choose files": "Dateien auswählen",
   "No files selected": "Keine Dateien ausgewählt"
 };
+
+Object.assign(deDict, {
+  "Hex bolts — DIN 933 / ISO 4017": "Sechskantschrauben — DIN 933 / ISO 4017",
+  "Socket head cap screws — DIN 912 / ISO 4762": "Innensechskantschrauben — DIN 912 / ISO 4762",
+  "Stainless steel 304 / A2 / 1.4301": "Edelstahl 304 / A2 / 1.4301",
+  "DIN 933 / ISO 4017": "DIN 933 / ISO 4017",
+  "DIN 912 / ISO 4762": "DIN 912 / ISO 4762",
+  "Schweißmutter, Sechskant (DIN 929)": "Schweißmutter, Sechskant (DIN 929)",
+  "Sechskantmutter DIN 934": "Sechskantmutter DIN 934",
+  "Sechskantmutter, extra hoch (GB 6175)": "Sechskantmutter, extra hoch (GB 6175)",
+  "Käfigmutter": "Käfigmutter",
+  "Sechskantmutter, hohe Form (GB 6170)": "Sechskantmutter, hohe Form (GB 6170)",
+  "Sechskantmutter Linksgewinde": "Sechskantmutter Linksgewinde",
+  "Schweißmutter, Vierkant (GB 928)": "Schweißmutter, Vierkant (GB 928)",
+  "": "",
+  "Rändelmutter, flach gerändert (DIN 178801)": "Rändelmutter, flach gerändert (DIN 178801)",
+  "Kronenmutter (GB 6181)": "Kronenmutter (GB 6181)",
+  "Sechskantmutter mit Flansch DIN 6923": "Sechskantmutter mit Flansch DIN 6923",
+  "Sechskantmutter mit Flansch, ohne Verzahnung (DI": "Sechskantmutter mit Flansch, ohne Verzahnung (DI",
+  "Sechskantmutter mit Flansch, selbstsichernd DIN": "Sechskantmutter mit Flansch, selbstsichernd DIN",
+  "Rändelmutter, konisch": "Rändelmutter, konisch",
+  "Hutmutter DIN 1587": "Hutmutter DIN 1587",
+  "Sechskantmutter Feingewinde (DIN 934)": "Sechskantmutter Feingewinde (DIN 934)",
+  "Hutmutter Feingewinde (DIN 1587)": "Hutmutter Feingewinde (DIN 1587)",
+  "Flache Sechskantmutter Feingewinde (DIN 439)": "Flache Sechskantmutter Feingewinde (DIN 439)",
+  "Flache Sechskantmutter DIN 439": "Flache Sechskantmutter DIN 439",
+  "Flügelmutter DIN 315": "Flügelmutter DIN 315",
+  "Sechskantmutter, metallisch sichernd (GB 6184)": "Sechskantmutter, metallisch sichernd (GB 6184)",
+  "Unterlegscheibe DIN 125": "Unterlegscheibe DIN 125",
+  "Unterlegscheibe DIN 9021": "Unterlegscheibe DIN 9021"
+});
+
+Object.assign(deDict, {"Current stainless steel 304 / A2 catalogue: bolts, nuts, washers and spring washers.": "Aktueller Edelstahl-304/A2-Katalog: Schrauben, Muttern, Unterlegscheiben und Federringe.", "Stainless steel 304 / A2 bolts, nuts, washers and spring washers for distributors, manufacturers and project buyers.": "Schrauben, Muttern, Unterlegscheiben und Federringe aus Edelstahl 304 / A2 für Händler, Hersteller und Projekteinkäufer."});
+
+Object.assign(deDict, {"Hex weld nut (DIN 929)": "Schweißmutter, Sechskant (DIN 929)", "Hex nut DIN 934": "Sechskantmutter DIN 934", "Extra-high hex nut (GB 6175)": "Sechskantmutter, extra hoch (GB 6175)", "Cage nut": "Käfigmutter", "High hex nut (GB 6170)": "Sechskantmutter, hohe Form (GB 6170)", "Left-hand thread hex nut": "Sechskantmutter Linksgewinde", "Square weld nut (GB 928)": "Schweißmutter, Vierkant (GB 928)", "": "", "Flat knurled nut (DIN 178801)": "Rändelmutter, flach gerändert (DIN 178801)", "Castellated nut (GB 6181)": "Kronenmutter (GB 6181)", "Hex flange nut DIN 6923": "Sechskantmutter mit Flansch DIN 6923", "Non-serrated hex flange nut (DI…": "Sechskantmutter mit Flansch, ohne Verzahnung (DI", "Self-locking hex flange nut DIN…": "Sechskantmutter mit Flansch, selbstsichernd DIN", "Conical knurled nut": "Rändelmutter, konisch", "Cap nut DIN 1587": "Hutmutter DIN 1587", "Fine-thread hex nut (DIN 934)": "Sechskantmutter Feingewinde (DIN 934)", "Fine-thread cap nut (DIN 1587)": "Hutmutter Feingewinde (DIN 1587)", "Fine-thread thin hex nut (DIN 439)": "Flache Sechskantmutter Feingewinde (DIN 439)", "Thin hex nut DIN 439": "Flache Sechskantmutter DIN 439", "Wing nut DIN 315": "Flügelmutter DIN 315", "All-metal lock nut (GB 6184)": "Sechskantmutter, metallisch sichernd (GB 6184)", "Flat washer DIN 125": "Unterlegscheibe DIN 125", "Large-series washer DIN 9021": "Unterlegscheibe DIN 9021"});
+
+Object.assign(deDict, {"Hex weld nut (DIN 929)": "Schweißmutter, Sechskant (DIN 929)", "Hex nut DIN 934": "Sechskantmutter DIN 934", "Extra-high hex nut (GB 6175)": "Sechskantmutter, extra hoch (GB 6175)", "Cage nut": "Käfigmutter", "High hex nut (GB 6170)": "Sechskantmutter, hohe Form (GB 6170)", "Left-hand thread hex nut": "Sechskantmutter Linksgewinde", "Square weld nut (GB 928)": "Schweißmutter, Vierkant (GB 928)", "Square nut DIN 557": "Vierkantmutter DIN 557", "Nylon insert cap nut DIN 986": "Hutmutter mit Kunststoffeinsatz DIN 986", "Nylon insert lock nut DIN 985": "Sechskantmutter mit Kunststoffeinsatz DIN 985", "Half-hex knurled nut (DIN 178806)": "Rändelmutter, halbsechskant (DIN 178806)", "Flat knurled nut (DIN 178801)": "Rändelmutter, flach gerändert (DIN 178801)", "Castellated nut (GB 6181)": "Kronenmutter (GB 6181)", "Hex flange nut DIN 6923": "Sechskantmutter mit Flansch DIN 6923", "Non-serrated hex flange nut (DI…": "Sechskantmutter mit Flansch, ohne Verzahnung (DI", "Self-locking hex flange nut DIN…": "Sechskantmutter mit Flansch, selbstsichernd DIN", "Conical knurled nut": "Rändelmutter, konisch", "Cap nut DIN 1587": "Hutmutter DIN 1587", "Fine-thread hex nut (DIN 934)": "Sechskantmutter Feingewinde (DIN 934)", "Fine-thread cap nut (DIN 1587)": "Hutmutter Feingewinde (DIN 1587)", "Fine-thread thin hex nut (DIN 439)": "Flache Sechskantmutter Feingewinde (DIN 439)", "Thin hex nut DIN 439": "Flache Sechskantmutter DIN 439", "Wing nut DIN 315": "Flügelmutter DIN 315", "All-metal lock nut (GB 6184)": "Sechskantmutter, metallisch sichernd (GB 6184)", "Flat washer DIN 125": "Unterlegscheibe DIN 125", "Spring washer (GB 93 / DIN 127)": "Federring (GB 93 / DIN 127)", "Large-series washer DIN 9021": "Unterlegscheibe DIN 9021"});

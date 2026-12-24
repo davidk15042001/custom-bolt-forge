@@ -3,6 +3,7 @@ import bolts from "@/assets/fastener-bolts.png.asset.json";
 import nuts from "@/assets/fastener-nuts.png.asset.json";
 import washers from "@/assets/fastener-washers.png.asset.json";
 import type { Lang } from "@/lib/i18n";
+export const CATALOG_VERSION = "304-20261206";
 export const priceList = rows;
 export type PriceRow = (typeof rows)[number];
 export const priceImages: Record<string, string> = {
@@ -12,10 +13,15 @@ export const priceImages: Record<string, string> = {
 };
 export const priceText = {
   en: {
-    title: "Product prices & specifications",
+    weight: "Weight kg / 1,000 pcs",
+    unitPrice: "EUR / piece",
+    kgPrice: "EUR / kg",
+    reference: "Reference price · 06 Dec 2026 · current quote required",
+
+    title: "Stainless steel 304 / A2 — prices & specifications",
     intro:
-      "Prices in EUR per 1,000 pieces, including delivery to Germany and the EU. Select an exact position for your quotation request.",
-    delivery: "Delivery to Germany & EU included",
+      "866 stainless steel 304 / A2 positions. Reference prices dated 6 December 2026, in EUR per 1,000 pieces. Select a position for a current quotation.",
+    delivery: "DDP Germany included",
     unit: "EUR / 1,000 pcs",
     search: "Search position, product, standard or size",
     all: "All specifications",
@@ -29,7 +35,7 @@ export const priceText = {
     next: "Next",
     results: "positions",
     notes:
-      "Material, strength grade and finish are not specified in this price list. Delivery is included for Germany and the EU. Tax treatment is confirmed with your quotation. 1,000 pieces is the price unit, not a minimum order quantity.",
+      "Material: 304 / A2 / 1.4301. DDP Germany includes sea freight, customs clearance, antidumping duty and 19% import VAT. Other EU destinations on request. Minimum order: 100 pieces per standard position; drawing parts: 500 pieces. Theoretical weights ±5%; actual weighed weight is binding. Offer validity was 7 days from 6 December 2026: request a current quotation.",
     source:
       "Some versions share the same dimensions but have different prices. Their original position numbers are preserved. Incomplete standard references are marked and must be confirmed.",
     incomplete: "Incomplete reference in source",
@@ -39,14 +45,19 @@ export const priceText = {
     browse: "View prices & variants",
     empty: "No matching positions.",
     scope: "Hex bolts, socket head cap screws, nuts, washers and spring washers.",
-    pricing: "Prices include delivery to Germany & EU",
+    pricing: "Stainless steel 304 / A2 · DDP Germany",
     page: "Page",
   },
   de: {
-    title: "Produktpreise & Spezifikationen",
+    weight: "Gewicht kg / 1.000 Stück",
+    unitPrice: "EUR / Stück",
+    kgPrice: "EUR / kg",
+    reference: "Richtpreis · 06.12.2026 · aktuelles Angebot erforderlich",
+
+    title: "Edelstahl 304 / A2 — Preise & Spezifikationen",
     intro:
-      "Preise in EUR je 1.000 Stück, inklusive Lieferung nach Deutschland und in die EU. Wählen Sie eine konkrete Position für Ihre Angebotsanfrage.",
-    delivery: "Lieferung nach Deutschland & EU inklusive",
+      "866 Positionen aus Edelstahl 304 / A2. Richtpreise vom 06.12.2026 in EUR je 1.000 Stück. Wählen Sie eine Position für ein aktuelles Angebot.",
+    delivery: "DDP Deutschland inklusive",
     unit: "EUR / 1.000 Stück",
     search: "Position, Produkt, Norm oder Größe suchen",
     all: "Alle Ausführungen",
@@ -60,7 +71,7 @@ export const priceText = {
     next: "Weiter",
     results: "Positionen",
     notes:
-      "Material, Festigkeitsklasse und Oberfläche sind in dieser Preisliste nicht angegeben. Die Lieferung nach Deutschland und in die EU ist inklusive. Die steuerliche Behandlung wird im Angebot bestätigt. 1.000 Stück ist die Preiseinheit, keine Mindestbestellmenge.",
+      "Werkstoff: 304 / A2 / 1.4301. DDP Deutschland inklusive Seefracht, Zollabfertigung, Antidumpingzoll und 19 % Einfuhrumsatzsteuer. Andere EU-Ziele auf Anfrage. Mindestbestellmenge: 100 Stück je Standardposition; Zeichnungsteile: 500 Stück. Gewichte theoretisch ±5 %; verbindlich ist das gewogene Gewicht. Das Angebot galt 7 Tage ab 06.12.2026: bitte ein aktuelles Angebot anfragen.",
     source:
       "Einige Ausführungen haben gleiche Maße, aber unterschiedliche Preise. Die ursprünglichen Positionsnummern bleiben erhalten. Unvollständige Normangaben sind gekennzeichnet und müssen bestätigt werden.",
     incomplete: "Unvollständige Normangabe in der Quelle",
@@ -70,13 +81,18 @@ export const priceText = {
     browse: "Preise & Varianten ansehen",
     empty: "Keine passenden Positionen.",
     scope: "Sechskantschrauben, Innensechskantschrauben, Muttern, Unterlegscheiben und Federringe.",
-    pricing: "Preise inklusive Lieferung nach Deutschland & EU",
+    pricing: "Edelstahl 304 / A2 · DDP Deutschland",
     page: "Seite",
   },
   zh: {
-    title: "产品价格与规格",
-    intro: "价格以欧元计，每1,000件，包含德国及欧盟配送。选择具体项目以申请报价。",
-    delivery: "包含德国及欧盟配送",
+    weight: "重量 kg / 1,000件",
+    unitPrice: "欧元 / 件",
+    kgPrice: "欧元 / kg",
+    reference: "参考价 · 2026年12月6日 · 请申请最新报价",
+
+    title: "不锈钢 304 / A2 — 价格与规格",
+    intro: "866项不锈钢304 / A2产品。参考价格日期为2026年12月6日，以欧元计，每1,000件。请选择项目申请最新报价。",
+    delivery: "包含德国DDP配送",
     unit: "欧元 / 1,000件",
     search: "搜索编号、产品、标准或尺寸",
     all: "所有规格",
@@ -90,7 +106,7 @@ export const priceText = {
     next: "下一页",
     results: "项",
     notes:
-      "此价格表未注明材质、强度等级和表面处理。包含德国及欧盟配送，税务处理将在报价中确认。1,000件是计价单位，并非最低订购量。",
+      "材质：304 / A2 / 1.4301。德国DDP包括海运、清关、反倾销税及19%进口增值税。其他欧盟目的地需询价。标准项目最低100件，图纸件最低500件。理论重量±5%，以实际称重为准。原报价自2026年12月6日起有效7天，请申请最新报价。",
     source: "部分型号尺寸相同但价格不同，保留原始编号。不完整的标准标注已标记，须进一步确认。",
     incomplete: "原文件标准标注不完整",
     image: "产品示意图",
@@ -99,7 +115,7 @@ export const priceText = {
     browse: "查看价格与规格",
     empty: "没有匹配的项目。",
     scope: "六角螺栓、内六角螺钉、螺母、平垫圈和弹簧垫圈。",
-    pricing: "价格包含德国及欧盟配送",
+    pricing: "价格包含德国DDP配送",
     page: "页",
   },
 };
@@ -206,6 +222,7 @@ export function filterPrices(category: string | undefined, search: PriceSearch, 
       (!q ||
         [
           r.position,
+          r.material,
           r.family,
           familyLabel(r, lang),
           r.size,
@@ -220,7 +237,7 @@ export function filterPrices(category: string | undefined, search: PriceSearch, 
 }
 export function priceRfqItem(row: PriceRow) {
   return {
-    id: `pricelist-${row.position}`,
+    id: `pricelist-${CATALOG_VERSION}-${row.position}`,
     name: row.family,
     category:
       row.category === "bolts"
@@ -235,5 +252,5 @@ export function priceRfqItem(row: PriceRow) {
 
 export function priceItemSummary(row: PriceRow, lang: Lang) {
   const c = priceText[lang];
-  return `${c.position} ${row.position} · ${versionLabel(row, lang)} · ${row.size}${row.length ? ` × ${row.length} mm` : ""} · ${formatPrice(row.priceCents, lang)} / ${c.unit.replace("EUR / ", "").replace("欧元 / ", "")} · ${c.delivery}`;
+  return `${row.material} · ${c.position} ${row.position} · ${versionLabel(row, lang)} · ${row.size}${row.length ? ` × ${row.length} mm` : ""} · ${formatPrice(row.priceCents, lang)} / ${c.unit.replace("EUR / ", "").replace("欧元 / ", "")} · ${c.delivery} · ${c.reference}`;
 }

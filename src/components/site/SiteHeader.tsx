@@ -10,7 +10,7 @@ import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
 
 const customLinkDefs = [
   { en: "Custom Bolts", zh: "非标螺栓", to: "/custom-manufacturing" },
-  { en: "Large-Diameter Fasteners", zh: "大规格紧固件", to: "/products/custom-fasteners" },
+  { en: "Large-Diameter Fasteners", zh: "大规格紧固件", to: "/custom-manufacturing" },
   { en: "Drawing-Based Parts", zh: "图纸定制件", to: "/custom-manufacturing" },
 ];
 

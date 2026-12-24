@@ -1,3 +1,4 @@
+import { CATALOG_VERSION } from "@/data/pricelist";
 import { Link } from "@tanstack/react-router";
 import { Plus, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -17,7 +18,7 @@ export function ProductCard({
 }) {
   const { items, add } = useRfq();
   const t = useT();
-  const id = `${categorySlug}/${product.slug}`;
+  const id = `${CATALOG_VERSION}/${categorySlug}/${product.slug}`;
   const inList = items.some((i) => i.id === id);
 
   return (

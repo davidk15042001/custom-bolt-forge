@@ -96,7 +96,7 @@ function CustomManufacturing() {
           </Link>
         </Button>
         <Button asChild variant="outline">
-          <Link to="/products/$category" params={{ category: "custom-fasteners" }}>
+          <Link to="/products">
             {t("Custom Portfolio", "定制产品系列")}
           </Link>
         </Button>

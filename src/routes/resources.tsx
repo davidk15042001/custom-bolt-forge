@@ -1,7 +1,7 @@
 import { PriceOverview } from "@/components/site/PriceList";
 import { Button } from "@/components/ui/button";
 import { priceText } from "@/data/pricelist";
-import pdf from "@/assets/product-prices-contact.pdf.asset.json";
+import pdf from "@/assets/stainless-304-ddp-germany.pdf.asset.json";
 import { useLang } from "@/lib/i18n";
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section } from "@/components/site/Section";
@@ -94,7 +94,7 @@ function Resources() {
       <PriceOverview />
       <Section title={c.pdf} intro={c.intro}>
         <Button asChild>
-          <a href={pdf.url} target="_blank" rel="noopener noreferrer">
+          <a href={pdf.url} download="Edelstahl-304-A2-DDP-Deutschland.pdf">
             {c.download}
           </a>
         </Button>

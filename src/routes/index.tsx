@@ -1,3 +1,4 @@
+import { PriceOverview } from "@/components/site/PriceList";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -21,24 +22,22 @@ import { RfqForm } from "@/components/site/RfqForm";
 import { categories, industries, faqs, workflow, COMPANY } from "@/data/catalog";
 import { useT } from "@/lib/i18n";
 import heroImg from "@/assets/hero-fasteners.jpg";
-import largeBoltImg from "@/assets/large-bolts.jpg";
-import solarImg from "@/assets/solar-fasteners.jpg";
 import drawingImg from "@/assets/custom-drawing.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Industrial Fasteners, Bolts & Custom Bolts up to M120 | Xiangjinxin" },
+      { title: "Edelstahl 304 / A2 Verbindungselemente | Xiangjinxin" },
       {
         name: "description",
         content:
-          "Industrial fastener manufacturer and wholesale supplier: hex and high-strength bolts, nuts, anchors, threaded rods, solar fasteners and drawing-based custom bolts M30–M120.",
+          "Edelstahl 304 / A2: Schrauben, Muttern, Unterlegscheiben und Federringe mit Richtpreisen für DDP Deutschland.",
       },
       { property: "og:title", content: "Industrial Fasteners for Standard, Heavy-Duty & Custom Applications" },
       {
         property: "og:description",
         content:
-          "Bolts, nuts, anchors, threaded components, solar fasteners and custom hardware for distributors, manufacturers and project buyers.",
+          "Stainless steel 304 / A2 bolts, nuts, washers and spring washers for distributors, manufacturers and project buyers.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -105,22 +104,6 @@ function Home() {
     t("Drawing-Based Manufacturing", "图纸定制加工"),
   ];
 
-  const gradeCards = [
-    { g: "8.8", t: t("General structural and machinery connections.", "通用结构件及机械设备连接。") },
-    { g: "10.9", t: t("Higher-load structural and equipment assemblies.", "高承载结构件及设备装配。") },
-    { g: "12.9", t: t("High-torque socket screw applications.", "高扭矩内六角螺钉应用。") },
-  ];
-
-  const solarItems = [
-    t("PV bolts and nuts", "光伏螺栓与螺母"),
-    t("Pressure-block bolts", "压块螺栓"),
-    t("C-channel fasteners", "C型钢连接件"),
-    t("Support components", "支撑组件"),
-    t("Clamps", "夹具"),
-    t("Triangle connectors", "三角连接件"),
-    t("Tile hooks", "瓦片挂钩"),
-  ];
-
   const workflowSteps = [
     t("Drawing", "图纸"),
     t("Engineering Requirement", "工程需求"),
@@ -153,8 +136,8 @@ function Home() {
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-graphite-foreground/80">
               {t(
-                "Bolts, nuts, anchors, threaded components, solar fasteners and custom hardware for distributors, manufacturers, engineering companies and project buyers.",
-                "为经销商、制造商、工程公司及项目采购方提供螺栓、螺母、地脚螺栓、螺纹件、光伏紧固件及非标定制五金件。",
+                "Stainless steel 304 / A2 bolts, nuts, washers and spring washers for distributors, manufacturers and project buyers.",
+                "为经销商、制造商及项目采购方提供不锈钢304 / A2螺栓、螺母、垫圈和弹簧垫圈。",
               )}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -214,8 +197,8 @@ function Home() {
         eyebrow={t("Product Portfolio", "产品系列")}
         title={t("Industrial Fastener Categories", "工业紧固件分类")}
         intro={t(
-          "Nine core categories covering standard assembly, structural connections, anchoring, photovoltaic mounting and non-standard components.",
-          "九大核心类别，涵盖标准装配、结构连接、锚固、光伏安装及非标定制件。",
+          "Current stainless steel 304 / A2 catalogue: bolts, nuts, washers and spring washers.",
+          "当前不锈钢304 / A2产品目录：螺栓、螺母、垫圈和弹簧垫圈。",
         )}
       >
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -244,129 +227,7 @@ function Home() {
         </div>
       </Section>
 
-      {/* High-strength */}
-      <Section
-        eyebrow={t("Grades 8.8 · 10.9 · 12.9", "强度等级 8.8 · 10.9 · 12.9")}
-        title={t("High-Strength Fasteners for Demanding Applications", "高强度紧固件，满足严苛应用")}
-        intro={t(
-          "High-strength hex bolts and socket head cap screws are listed in grades 8.8, 10.9 and 12.9 for structural, machinery and heavy equipment connections.",
-          "高强度六角螺栓及内六角螺钉提供8.8、10.9、12.9强度等级，适用于结构件、机械及重型设备连接。",
-        )}
-      >
-        <div className="grid gap-4 sm:grid-cols-3">
-          {gradeCards.map((x) => (
-            <div key={x.g} className="rule-accent border border-border bg-card p-6">
-              <p className="spec-value text-4xl font-bold">{x.g}</p>
-              <p className="mt-2 text-sm text-muted-foreground">{x.t}</p>
-            </div>
-          ))}
-        </div>
-        <Button asChild variant="outline" className="mt-8">
-          <Link to="/products/$category" params={{ category: "bolts" }}>
-            {t("Explore High-Strength Bolts", "查看高强度螺栓")}
-          </Link>
-        </Button>
-      </Section>
-
-      {/* Large bolts */}
-      <section className="bg-graphite text-graphite-foreground">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-20 lg:grid-cols-2">
-          <div>
-            <p className="eyebrow text-safety">{t("Large Diameter Fasteners", "大直径紧固件")}</p>
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-              {t("Custom Heavy-Duty Bolts Up to M120", "非标重型螺栓，最大可达M120")}
-            </h2>
-            <p className="mt-4 text-graphite-foreground/80">
-              {t(
-                "For heavy machinery, structures, equipment and industrial projects requiring dimensions beyond standard fastener ranges. Length, grade, material and finish are confirmed against your drawing.",
-                "适用于超出标准紧固件规格范围的重型机械、结构、设备及工业项目。长度、强度等级、材质及表面处理均根据您的图纸确认。",
-              )}
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Button asChild size="lg">
-                <Link to="/contact">{t("Request Custom Bolt Quote", "获取非标螺栓报价")}</Link>
-              </Button>
-              <Button asChild size="lg" variant="secondary">
-                <Link to="/products/$category" params={{ category: "custom-fasteners" }}>
-                  {t("Custom Portfolio", "非标产品系列")}
-                </Link>
-              </Button>
-            </div>
-          </div>
-          <img
-            src={largeBoltImg}
-            alt={t("Large diameter forged industrial bolt in a factory")}
-            loading="lazy"
-            width={1200}
-            height={800}
-            className="w-full border border-graphite-foreground/15 object-cover"
-          />
-        </div>
-      </section>
-
-      {/* Anchors / construction */}
-      <Section
-        eyebrow={t("Anchoring", "锚固")}
-        title={t("Anchor & Construction Fasteners", "地脚螺栓及建筑紧固件")}
-        intro={t(
-          "Foundation bolts, U-bolts, washers, expansion anchors, chemical anchors and sleeve or wedge anchoring systems for construction and machinery bases.",
-          "地脚螺栓、U型螺栓、垫圈、膨胀锚栓、化学锚栓及套筒或楔式锚固系统，适用于建筑及机械基础。",
-        )}
-      >
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            ...(categories.find((c) => c.slug === "anchor-bolts")?.products ?? []),
-            ...(categories.find((c) => c.slug === "expansion-anchors")?.products ?? []),
-          ]
-            .slice(0, 8)
-            .map((p) => (
-              <div key={p.slug} className="border border-border bg-card p-5">
-                <h3 className="text-base font-semibold">{t(p.name)}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{t(p.summary)}</p>
-              </div>
-            ))}
-        </div>
-      </Section>
-
-      {/* Solar */}
-      <Section tone="muted">
-        <div className="grid items-center gap-10 lg:grid-cols-2">
-          <img
-            src={solarImg}
-            alt={t("Stainless steel solar mounting clamps and bolts on a photovoltaic structure")}
-            loading="lazy"
-            width={1200}
-            height={800}
-            className="w-full border border-border object-cover"
-          />
-          <div>
-            <p className="eyebrow">{t("Solar / PV", "光伏 / PV")}</p>
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-              {t("Fasteners for Solar Mounting Systems", "光伏支架安装紧固件")}
-            </h2>
-            <ul className="mt-5 grid gap-2 sm:grid-cols-2">
-              {solarItems.map((i) => (
-                <li key={i} className="flex items-start gap-2 text-sm">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-safety" />
-                  {i}
-                </li>
-              ))}
-            </ul>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Button asChild>
-                <Link to="/products/$category" params={{ category: "solar-fasteners" }}>
-                  {t("Explore Solar Fasteners", "查看光伏紧固件")}
-                </Link>
-              </Button>
-              <Button asChild variant="outline">
-                <Link to="/industries/$slug" params={{ slug: "solar" }}>
-                  {t("Request PV Project Quote", "获取光伏项目报价")}
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-      </Section>
+      <PriceOverview />
 
       {/* Custom manufacturing */}
       <Section

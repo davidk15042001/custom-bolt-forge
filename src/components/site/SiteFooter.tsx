@@ -1,32 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { useT } from "@/lib/i18n";
-import { COMPANY } from "@/data/catalog";
+import { COMPANY, categories } from "@/data/catalog";
 import { COMPANY_PHONE, COMPANY_PHONE_URI, COMPANY_WHATSAPP_URL } from "@/data/contact";
 
 const columns: { title: string; links: { label: string; to: string; params?: Record<string, string> }[] }[] = [
   {
     title: "Products",
-    links: [
-      { label: "Bolts", to: "/products/$category", params: { category: "bolts" } },
-      { label: "Nuts", to: "/products/$category", params: { category: "nuts" } },
-      { label: "Threaded Rods", to: "/products/$category", params: { category: "threaded-rods" } },
-      { label: "Anchors", to: "/products/$category", params: { category: "anchor-bolts" } },
-      {
-        label: "Self-Drilling Screws",
-        to: "/products/$category",
-        params: { category: "self-drilling-screws" },
-      },
-      {
-        label: "Solar Fasteners",
-        to: "/products/$category",
-        params: { category: "solar-fasteners" },
-      },
-      {
-        label: "Custom Fasteners",
-        to: "/products/$category",
-        params: { category: "custom-fasteners" },
-      },
-    ],
+    links: categories.map((c) => ({ label: c.short, to: "/products/$category", params: { category: c.slug } })),
   },
   {
     title: "Industries",
@@ -46,8 +26,7 @@ const columns: { title: string; links: { label: string; to: string; params?: Rec
       { label: "Drawing-Based Fasteners", to: "/custom-manufacturing" },
       {
         label: "Special Fasteners",
-        to: "/products/$category",
-        params: { category: "custom-fasteners" },
+        to: "/custom-manufacturing",
       },
       { label: "Upload Drawing", to: "/contact" },
     ],

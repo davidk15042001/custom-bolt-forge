@@ -29,406 +29,609 @@ export type Category = {
 
 export const categories: Category[] = [
   {
-    slug: "bolts",
-    name: "Industrial Bolts",
-    short: "Bolts",
-    intro:
-      "Standard, high-strength and structural bolts, plus large-diameter custom bolts manufactured to drawing.",
-    products: [
+    "slug": "bolts",
+    "name": "Industrial Bolts",
+    "short": "Bolts",
+    "intro": "Stainless steel 304 / A2 / 1.4301",
+    "products": [
       {
-        slug: "hex-bolts",
-        name: "Hex Bolts — Grade 4.8",
-        summary: "General purpose hex head bolts for standard industrial assembly.",
-        specs: [
-          { label: "Diameter", value: "M6 – M24" },
-          { label: "Grade", value: "4.8" },
-          { label: "Head type", value: "Hex" },
+        "slug": "hex-bolts",
+        "name": "Hex bolts — DIN 933 / ISO 4017",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "DIN 933 / ISO 4017"
+          },
+          {
+            "label": "Size",
+            "value": "M4, M5, M6, M8, M10, M12, M14, M16, M18, M20, M22, M24, M27, M30"
+          }
         ],
-        applications: ["General assembly", "Construction", "Equipment mounting"],
+        "applications": []
       },
       {
-        slug: "high-strength-bolts",
-        name: "High-Strength Hex Bolts",
-        summary: "High-strength hex bolts for structural and demanding load applications.",
-        specs: [
-          { label: "Diameter", value: "M8 – M30" },
-          { label: "Grade", value: "8.8 / 10.9 / 12.9" },
-          { label: "Head type", value: "Hex" },
+        "slug": "variant-2",
+        "name": "Socket head cap screws — DIN 912 / ISO 4762",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "DIN 912 / ISO 4762"
+          },
+          {
+            "label": "Size",
+            "value": "M2.5, M3, M4, M5, M6, M8, M10, M12, M14, M16, M18, M20"
+          }
         ],
-        applications: ["Steel structures", "Machinery", "Heavy equipment"],
-      },
+        "applications": []
+      }
+    ]
+  },
+  {
+    "slug": "nuts",
+    "name": "Industrial Nuts",
+    "short": "Nuts",
+    "intro": "Stainless steel 304 / A2 / 1.4301",
+    "products": [
       {
-        slug: "custom-large-bolts",
-        name: "Extra-Large Custom Bolts",
-        summary:
-          "Large-diameter custom bolts manufactured to customer drawing for heavy industrial applications.",
-        specs: [
-          { label: "Diameter", value: "M30 – M120" },
-          { label: "Basis", value: "Customer drawing / specification" },
-          { label: "Grade", value: "Contact us for details" },
+        "slug": "variant-1",
+        "name": "Hex weld nut (DIN 929)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Schweißmutter, Sechskant (DIN 929)"
+          },
+          {
+            "label": "Size",
+            "value": "M4, M5, M6, M8, M10, M12, M16"
+          }
         ],
-        custom: true,
-        applications: ["Heavy machinery", "Infrastructure", "Energy", "Mining equipment"],
+        "applications": []
       },
       {
-        slug: "flange-bolts",
-        name: "Hex Flange Bolts",
-        summary: "Integrated flange head bolts distributing load without a separate washer.",
-        specs: [
-          { label: "Diameter", value: "M6 – M16" },
-          { label: "Head type", value: "Hex flange" },
+        "slug": "variant-2",
+        "name": "Hex nut DIN 934",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter DIN 934"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M14, M16, M18, M20, M22, M24, M27, M30, M33, M36"
+          }
         ],
-        applications: ["Machinery", "Vehicle and trailer assembly"],
+        "applications": []
       },
       {
-        slug: "socket-head-screws",
-        name: "Socket Head Cap Screws",
-        summary: "Internal hex drive cap screws for compact, high-torque assemblies.",
-        specs: [
-          { label: "Grade", value: "8.8 / 10.9 / 12.9" },
-          { label: "Drive", value: "Internal hex" },
+        "slug": "variant-3",
+        "name": "Extra-high hex nut (GB 6175)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter, extra hoch (GB 6175)"
+          },
+          {
+            "label": "Size",
+            "value": "M6, M8, M10, M12, M14, M16, M18, M20"
+          }
         ],
-        applications: ["Machinery", "Tooling", "Equipment manufacturing"],
+        "applications": []
       },
       {
-        slug: "countersunk-socket-screws",
-        name: "Countersunk Socket Screws",
-        summary: "Flat head socket screws for flush-mounted assemblies.",
-        specs: [
-          { label: "Diameter", value: "M4 – M24" },
-          { label: "Head type", value: "Countersunk" },
+        "slug": "variant-4",
+        "name": "Cage nut",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Käfigmutter"
+          },
+          {
+            "label": "Size",
+            "value": "M5, M6, M8, M10"
+          }
         ],
-        applications: ["Machinery", "Panels and fixtures"],
+        "applications": []
       },
       {
-        slug: "tension-control-bolts",
-        name: "Tension Control / Torshear Bolts",
-        summary: "Torshear type bolt assemblies for controlled structural bolting.",
-        specs: [{ label: "Diameter", value: "M16 – M24" }],
-        applications: ["Steel structures", "Bridges", "Towers"],
+        "slug": "variant-5",
+        "name": "High hex nut (GB 6170)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter, hohe Form (GB 6170)"
+          },
+          {
+            "label": "Size",
+            "value": "M5, M6, M8, M10, M12, M14, M16, M18, M20, M22, M24"
+          }
+        ],
+        "applications": []
       },
       {
-        slug: "special-shaped-bolts",
-        name: "Special-Shaped Bolts",
-        summary:
-          "T-slot bolts, eye bolts, articulated and lifting eye bolts, square-head and reverse-thread bolts.",
-        specs: [{ label: "Basis", value: "Standard range or customer drawing" }],
-        custom: true,
-        applications: ["Lifting", "Machine tooling", "Special fixtures"],
+        "slug": "variant-6",
+        "name": "Left-hand thread hex nut",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter Linksgewinde"
+          },
+          {
+            "label": "Size",
+            "value": "M6, M8, M10, M12, M14, M16, M18, M20"
+          }
+        ],
+        "applications": []
       },
-    ],
+      {
+        "slug": "variant-7",
+        "name": "Square weld nut (GB 928)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Schweißmutter, Vierkant (GB 928)"
+          },
+          {
+            "label": "Size",
+            "value": "M4, M5, M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-8",
+        "name": "Square nut DIN 557",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Vierkantmutter DIN 557"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-9",
+        "name": "Nylon insert cap nut DIN 986",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Hutmutter mit Kunststoffeinsatz DIN 986"
+          },
+          {
+            "label": "Size",
+            "value": "M5, M6, M8, M10"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-10",
+        "name": "Nylon insert lock nut DIN 985",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter mit Kunststoffeinsatz DIN 985"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M14, M16, M18, M20"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-11",
+        "name": "Half-hex knurled nut (DIN 178806)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Rändelmutter, halbsechskant (DIN 178806)"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-12",
+        "name": "Flat knurled nut (DIN 178801)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Rändelmutter, flach gerändert (DIN 178801)"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-13",
+        "name": "Castellated nut (GB 6181)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Kronenmutter (GB 6181)"
+          },
+          {
+            "label": "Size",
+            "value": "M8, M10, M12, M14, M16, M18, M20, M22, M24"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-14",
+        "name": "Hex flange nut DIN 6923",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter mit Flansch DIN 6923"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M14, M16, M20"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-15",
+        "name": "Non-serrated hex flange nut (DI…",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter mit Flansch, ohne Verzahnung (DI"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M16"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-16",
+        "name": "Self-locking hex flange nut DIN…",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter mit Flansch, selbstsichernd DIN"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M16"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-17",
+        "name": "Conical knurled nut",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Rändelmutter, konisch"
+          },
+          {
+            "label": "Size",
+            "value": "M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-18",
+        "name": "Cap nut DIN 1587",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Hutmutter DIN 1587"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12, M14, M16, M18, M20, M22, M24"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-19",
+        "name": "Fine-thread hex nut (DIN 934)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter Feingewinde (DIN 934)"
+          },
+          {
+            "label": "Size",
+            "value": "10*1.0, 10*1.25, 12*1.0, 12*1.25, 12*1.5, 14*1.5, 16*1.5, 18*1.5, 20*1.5, 20*2.0, 6*0.75, 8*1.0"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-20",
+        "name": "Fine-thread cap nut (DIN 1587)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Hutmutter Feingewinde (DIN 1587)"
+          },
+          {
+            "label": "Size",
+            "value": "M8, 10*1.0, 10*1.25, 12*1.25, 12*1.5, 16*1.5, 8*1.0"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-21",
+        "name": "Fine-thread thin hex nut (DIN 439)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Flache Sechskantmutter Feingewinde (DIN 439)"
+          },
+          {
+            "label": "Size",
+            "value": "10*1.0, 10*1.25, 12*1.0, 12*1.25, 12*1.5, 14*1.5, 16*1.5, 18*1.5, 20*1.5, 20*2.0, 8*1.0"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-22",
+        "name": "Thin hex nut DIN 439",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Flache Sechskantmutter DIN 439"
+          },
+          {
+            "label": "Size",
+            "value": "M5, M6, M8, M10, M12, M14, M16, M18, M20"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-23",
+        "name": "Wing nut DIN 315",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Flügelmutter DIN 315"
+          },
+          {
+            "label": "Size",
+            "value": "M3, M4, M5, M6, M8, M10, M12"
+          }
+        ],
+        "applications": []
+      },
+      {
+        "slug": "variant-24",
+        "name": "All-metal lock nut (GB 6184)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Sechskantmutter, metallisch sichernd (GB 6184)"
+          },
+          {
+            "label": "Size",
+            "value": "M4, M5, M6, M8, M10, M12, M14, M16, M20"
+          }
+        ],
+        "applications": []
+      }
+    ]
   },
   {
-    slug: "nuts",
-    name: "Industrial Nuts",
-    short: "Nuts",
-    intro:
-      "Hex, flange, locking, heavy forged and application-specific nuts for industrial and project supply.",
-    products: [
+    "slug": "anchor-bolts",
+    "name": "Washers, Spring Washers & Special Washers",
+    "short": "Washers, Spring Washers & Special Washers",
+    "intro": "Stainless steel 304 / A2 / 1.4301",
+    "products": [
       {
-        slug: "hex-nuts",
-        name: "Hex Nuts",
-        summary: "Standard hex nuts, coarse and fine thread variants where applicable.",
-        specs: [{ label: "Thread", value: "Coarse / fine" }],
-        applications: ["General assembly", "Construction", "Machinery"],
+        "slug": "variant-1",
+        "name": "Flat washer DIN 125",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Unterlegscheibe DIN 125"
+          },
+          {
+            "label": "Size",
+            "value": "Φ3*7*0.5, Φ4*9*0.8, Φ5*10*0.8, Φ5*10*1.0, Φ6*12*1.0, Φ6*12*1.2, Φ6*12*1.5, Φ8*16*1.2, Φ8*16*1.5, Φ10*20*1.5, Φ10*20*2.0, Φ12*24*1.5, Φ12*24*2.0, Φ14*28*2.0, Φ16*30*2.0, Φ16*30*3.0, Φ18*34*3.0, Φ20*37*3.0, Φ22*39*3.0, Φ24*44*3.0, Φ24*44*4.0, Φ27*50*3.0, Φ27*50*4.0, Φ30*56*4.0, Φ33*60*4.0, Φ36*66*5.0"
+          }
+        ],
+        "applications": []
       },
       {
-        slug: "flange-nuts",
-        name: "Flange Nuts",
-        summary: "Flanged nuts with integrated bearing surface.",
-        specs: [{ label: "Type", value: "Flange" }],
-        applications: ["Machinery", "Vehicle assembly"],
+        "slug": "variant-2",
+        "name": "Spring washer (GB 93 / DIN 127)",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Federring (GB 93 / DIN 127)"
+          },
+          {
+            "label": "Size",
+            "value": "Φ3, Φ4, Φ5, Φ6, Φ8, Φ10, Φ12, Φ14, Φ16, Φ18, Φ20, Φ22, Φ24, Φ27, Φ30, Φ33, Φ36"
+          }
+        ],
+        "applications": []
       },
       {
-        slug: "lock-nuts",
-        name: "Nylon Lock Nuts & Slotted Self-Locking Nuts",
-        summary: "Prevailing-torque and nylon insert locking nuts for vibration environments.",
-        specs: [{ label: "Type", value: "Nylon insert / slotted self-locking" }],
-        applications: ["Machinery", "Transport equipment"],
-      },
-      {
-        slug: "heavy-nuts",
-        name: "Thick / Heavy & Hot-Forged Nuts",
-        summary: "Heavy pattern and hot-forged nuts for high-load structural connections.",
-        specs: [{ label: "Type", value: "Heavy hex / hot forged" }],
-        applications: ["Steel structures", "Infrastructure", "Towers"],
-      },
-      {
-        slug: "weld-nuts",
-        name: "Weld Nuts",
-        summary: "Weldable nuts for fabricated and OEM assemblies.",
-        specs: [{ label: "Type", value: "Weld" }],
-        applications: ["Fabrication", "OEM manufacturing"],
-      },
-      {
-        slug: "special-nuts",
-        name: "Round, Wing, Cap, Slotted, Cylindrical & Anti-Theft Nuts",
-        summary: "Application-specific nut families available across the portfolio.",
-        specs: [{ label: "Type", value: "Multiple families" }],
-        applications: ["Equipment", "Fixtures", "Security fastening"],
-      },
-      {
-        slug: "solar-tower-nuts",
-        name: "Solar / PV Nuts & Tower Nuts",
-        summary: "Nuts supplied for photovoltaic mounting systems and tower structures.",
-        specs: [{ label: "Type", value: "PV / tower" }],
-        applications: ["Solar mounting", "Towers"],
-      },
-    ],
-  },
-  {
-    slug: "threaded-rods",
-    name: "Threaded Rods & Stud Bolts",
-    short: "Threaded Rods & Studs",
-    intro: "Double-end studs and fully threaded rods for flanges, structures and equipment.",
-    products: [
-      {
-        slug: "stud-bolts",
-        name: "Double-End Studs",
-        summary: "Double-end stud bolts for flanged and bolted connections.",
-        specs: [{ label: "Type", value: "Double-end stud" }],
-        applications: ["Flange connections", "Machinery", "Energy"],
-      },
-      {
-        slug: "fully-threaded-rods",
-        name: "Fully Threaded Rods",
-        summary: "Fully threaded rod supplied in standard and cut-to-requirement lengths.",
-        specs: [{ label: "Type", value: "Fully threaded" }],
-        applications: ["Construction", "Suspension systems", "Anchoring"],
-      },
-      {
-        slug: "trapezoidal-thread-rods",
-        name: "Trapezoidal Threaded Rods",
-        summary: "Trapezoidal thread rods for motion and load transfer applications.",
-        specs: [{ label: "Thread", value: "Trapezoidal" }],
-        custom: true,
-        applications: ["Machinery", "Lifting equipment"],
-      },
-    ],
-  },
-  {
-    slug: "anchor-bolts",
-    name: "Anchor & Foundation Fasteners",
-    short: "Anchor Fasteners",
-    intro: "Foundation and embedded fastening components for structures and machinery bases.",
-    products: [
-      {
-        slug: "foundation-bolts",
-        name: "Anchor Bolts / Foundation Bolts",
-        summary: "Embedded anchor and foundation bolts, standard shapes or to drawing.",
-        specs: [{ label: "Basis", value: "Standard shapes or customer drawing" }],
-        applications: ["Steel structures", "Machinery foundations", "Infrastructure"],
-      },
-      {
-        slug: "u-bolts",
-        name: "U-Bolts",
-        summary: "U-shaped clamping bolts for pipe, tube and structural fixing.",
-        specs: [{ label: "Type", value: "U-bolt" }],
-        applications: ["Piping", "Transport", "Construction"],
-      },
-      {
-        slug: "washers",
-        name: "Washers, Spring Washers & Special Washers",
-        summary: "Flat, spring and special washers supplied with bolt assemblies.",
-        specs: [{ label: "Type", value: "Flat / spring / special" }],
-        applications: ["All bolted connections"],
-      },
-    ],
-  },
-  {
-    slug: "expansion-anchors",
-    name: "Expansion & Anchoring Systems",
-    short: "Expansion Anchors",
-    intro: "Mechanical and chemical anchoring systems for concrete and masonry.",
-    products: [
-      {
-        slug: "external-expansion-bolts",
-        name: "External Expansion Bolts",
-        summary: "Through-bolt style expansion anchors.",
-        specs: [{ label: "Type", value: "External expansion" }],
-        applications: ["Construction", "Equipment mounting"],
-      },
-      {
-        slug: "internal-expansion-anchors",
-        name: "Internal & Countersunk Expansion Anchors",
-        summary: "Internally set anchors including countersunk versions.",
-        specs: [{ label: "Type", value: "Internal / countersunk" }],
-        applications: ["Concrete fixing", "Interior structures"],
-      },
-      {
-        slug: "chemical-anchors",
-        name: "Chemical Anchors",
-        summary: "Chemically bonded anchoring components.",
-        specs: [{ label: "Type", value: "Chemical" }],
-        applications: ["Concrete", "Retrofit anchoring"],
-      },
-      {
-        slug: "sleeve-wedge-anchors",
-        name: "Sleeve & Wedge / Heavy-Duty Anchors",
-        summary: "Sleeve, wedge and heavy-duty anchoring fasteners.",
-        specs: [{ label: "Type", value: "Sleeve / wedge / heavy duty" }],
-        applications: ["Structural fixing", "Machinery bases"],
-      },
-    ],
-  },
-  {
-    slug: "self-drilling-screws",
-    name: "Self-Drilling & Self-Tapping Fasteners",
-    short: "Self-Drilling Fasteners",
-    intro: "Drilling and tapping screws for sheet metal, roofing, board and interior systems.",
-    products: [
-      {
-        slug: "hex-self-drilling-screws",
-        name: "Hex Self-Drilling Screws",
-        summary: "Hex washer head self-drilling screws.",
-        specs: [{ label: "Head type", value: "Hex washer" }],
-        applications: ["Roofing", "Steel sheet", "Cladding"],
-      },
-      {
-        slug: "stainless-self-drilling-screws",
-        name: "Stainless Steel Self-Drilling Screws",
-        summary: "Stainless self-drilling screws for corrosion-exposed assemblies.",
-        specs: [{ label: "Material", value: "Stainless steel" }],
-        applications: ["Outdoor structures", "Solar", "Coastal projects"],
-      },
-      {
-        slug: "self-tapping-screws",
-        name: "Self-Tapping & Countersunk Self-Tapping Screws",
-        summary: "Self-tapping screws in multiple head types.",
-        specs: [{ label: "Head type", value: "Multiple" }],
-        applications: ["Sheet metal", "Assembly"],
-      },
-      {
-        slug: "drywall-fiberboard-screws",
-        name: "Drywall & Fiberboard Screws",
-        summary: "Board fixing screws for interior construction.",
-        specs: [{ label: "Type", value: "Drywall / fiberboard" }],
-        applications: ["Interior construction", "Board systems"],
-      },
-    ],
-  },
-  {
-    slug: "pins-rivets",
-    name: "Pins, Rivets & Retaining Components",
-    short: "Pins & Rivets",
-    intro: "Positioning, joining and retaining components for machinery and fabrication.",
-    products: [
-      {
-        slug: "pins",
-        name: "Cylindrical, Taper, Cotter & Locating Pins",
-        summary: "Pin families for positioning and securing components.",
-        specs: [{ label: "Type", value: "Cylindrical / taper / cotter / locating" }],
-        applications: ["Machinery", "Equipment assembly"],
-      },
-      {
-        slug: "rivets",
-        name: "Round-Head & Blind Rivets",
-        summary: "Solid and blind rivets for permanent joints.",
-        specs: [{ label: "Type", value: "Round head / blind" }],
-        applications: ["Fabrication", "Sheet assembly"],
-      },
-      {
-        slug: "welding-studs",
-        name: "Structural Welding Studs",
-        summary: "Shear connector style welding studs for structural work.",
-        specs: [{ label: "Type", value: "Welding stud" }],
-        applications: ["Steel structures", "Composite decks"],
-      },
-      {
-        slug: "retaining-rings",
-        name: "Shaft & Internal Retaining Rings / Circlips",
-        summary: "External and internal retaining rings.",
-        specs: [{ label: "Type", value: "External / internal" }],
-        applications: ["Machinery", "Drive assemblies"],
-      },
-    ],
-  },
-  {
-    slug: "solar-fasteners",
-    name: "Solar & Photovoltaic Fasteners",
-    short: "Solar Fasteners",
-    intro:
-      "Fastening and connection components for PV mounting systems, ground structures and rooftop installations.",
-    products: [
-      {
-        slug: "pv-bolts-nuts",
-        name: "PV Bolts & Nuts",
-        summary: "Bolt and nut components for photovoltaic mounting structures.",
-        specs: [{ label: "Application", value: "PV mounting" }],
-        applications: ["Solar mounting", "EPC projects"],
-      },
-      {
-        slug: "pressure-block-bolts",
-        name: "Pressure Block Bolts",
-        summary: "Module pressure block bolt sets.",
-        specs: [{ label: "Application", value: "Module clamping" }],
-        applications: ["Solar mounting"],
-      },
-      {
-        slug: "c-channel-bolts",
-        name: "C-Channel Matching Bolts",
-        summary: "Bolts matched to C-channel mounting profiles.",
-        specs: [{ label: "Application", value: "C-channel profiles" }],
-        applications: ["Solar structures"],
-      },
-      {
-        slug: "solar-support-components",
-        name: "Support Brace Rods & Seismic Support Accessories",
-        summary: "Bracing rods and seismic support accessory components.",
-        specs: [{ label: "Type", value: "Support / bracing" }],
-        applications: ["Solar structures", "Building services"],
-      },
-      {
-        slug: "clamps-connectors-hooks",
-        name: "Clamps, Triangle Connectors & Tile Hooks",
-        summary: "Connection hardware for rooftop and ground-mount systems.",
-        specs: [{ label: "Type", value: "Clamp / connector / hook" }],
-        applications: ["Rooftop PV", "Ground mount PV"],
-      },
-    ],
-  },
-  {
-    slug: "custom-fasteners",
-    name: "Custom & Non-Standard Fasteners",
-    short: "Custom Fasteners",
-    intro:
-      "Drawing-based components, special geometries, oversized and reverse-thread fasteners reviewed case by case.",
-    products: [
-      {
-        slug: "custom-special-shaped-bolts",
-        name: "Custom Special-Shaped Bolts",
-        summary: "Non-standard geometries manufactured to customer drawing.",
-        specs: [{ label: "Basis", value: "Customer drawing" }],
-        custom: true,
-        applications: ["OEM", "Machinery", "Special equipment"],
-      },
-      {
-        slug: "oversized-components",
-        name: "Oversized & Extra-Long Components",
-        summary: "Components beyond standard catalogue dimensions.",
-        specs: [{ label: "Diameter", value: "Custom bolts M30 – M120" }],
-        custom: true,
-        applications: ["Heavy industry", "Infrastructure", "Energy"],
-      },
-      {
-        slug: "reverse-thread-fasteners",
-        name: "Reverse-Thread Screws",
-        summary: "Left-hand thread fasteners for specific mechanical requirements.",
-        specs: [{ label: "Thread", value: "Left-hand / reverse" }],
-        custom: true,
-        applications: ["Machinery", "Rotating assemblies"],
-      },
-      {
-        slug: "drawing-based-fasteners",
-        name: "Drawing-Based Custom Components",
-        summary:
-          "Send a drawing, sample or specification for technical and commercial review.",
-        specs: [{ label: "Input", value: "PDF / DWG / DXF / STEP / sample" }],
-        custom: true,
-        applications: ["All industrial sectors"],
-      },
-    ],
-  },
+        "slug": "variant-3",
+        "name": "Large-series washer DIN 9021",
+        "summary": "Stainless steel 304 / A2 / 1.4301",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "304 / A2 / 1.4301"
+          },
+          {
+            "label": "Standard",
+            "value": "Unterlegscheibe DIN 9021"
+          },
+          {
+            "label": "Size",
+            "value": "Φ3*9*0.8, Φ4*12*1.0, Φ5*15*1.2, Φ6*18*1.2, Φ6*18*1.5, Φ8*24*1.5, Φ8*24*2.0, Φ10*30*1.5, Φ10*30*2.0, Φ10*30*3.0, Φ12*37*2.0, Φ12*37*3.0, Φ14*44*3.0, Φ16*50*3.0, Φ18*50*3.0, Φ18*56*4.0, Φ20*60*4.0, Φ22*66*4.0, Φ24*72*4.0"
+          }
+        ],
+        "applications": []
+      }
+    ]
+  }
 ];
 
 export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);
@@ -442,7 +645,7 @@ export type Industry = {
   cta: string;
 };
 
-export const industries: Industry[] = [
+const industryDefinitions: Industry[] = [
   {
     slug: "construction",
     name: "Construction",
@@ -553,6 +756,8 @@ export const industries: Industry[] = [
   },
 ];
 
+export const industries: Industry[] = industryDefinitions.map((industry) => ({ ...industry, products: ["Bolts", "Nuts", "Washers, Spring Washers & Special Washers"] }));
+
 export const getIndustry = (slug: string) => industries.find((i) => i.slug === slug);
 
 export const buyerTypes = [
@@ -581,34 +786,7 @@ export const workflow = [
 ];
 
 export const faqs = [
-  {
-    q: "What fasteners do you supply?",
-    a: "Bolts, nuts, threaded rods and studs, anchor and foundation fasteners, expansion anchors, self-drilling and self-tapping screws, pins, rivets and retaining components, solar / PV fasteners, and custom non-standard fasteners.",
-  },
-  {
-    q: "Which bolt sizes are available?",
-    a: "Hex bolts in grade 4.8 are listed from M6 to M24, high-strength hex bolts from M8 to M30, flange bolts from M6 to M16, countersunk socket screws from M4 to M24 and tension control bolts from M16 to M24. Custom large bolts are handled in the M30 to M120 category.",
-  },
-  {
-    q: "Do you supply high-strength bolts?",
-    a: "Yes. Grades 8.8, 10.9 and 12.9 are listed for high-strength hex bolts and socket head cap screws.",
-  },
-  {
-    q: "Do you offer large-diameter bolts?",
-    a: "Yes. Custom bolts are handled in an M30 to M120 category. Length, grade, material and finish are confirmed case by case against your drawing.",
-  },
-  {
-    q: "Can you manufacture non-standard fasteners?",
-    a: "Yes. Drawing-based custom components, special geometries, oversized and extra-long parts are reviewed against your technical documentation.",
-  },
-  {
-    q: "Do you manufacture reverse-thread products?",
-    a: "Reverse-thread (left-hand) screws and trapezoidal threaded rods are part of the custom portfolio.",
-  },
-  {
-    q: "Do you supply solar fasteners?",
-    a: "Yes — PV bolts and nuts, pressure-block bolts, support brace rods, seismic support accessories, C-channel matching bolts, clamps, triangle connectors and tile hooks.",
-  },
+  { q: "What fasteners do you supply?", a: "Stainless steel 304 / A2 bolts, nuts, washers and spring washers for distributors, manufacturers and project buyers." },
   {
     q: "How can I request pricing?",
     a: "Add products to your RFQ list and submit it, or send your product list directly through the Request Center.",

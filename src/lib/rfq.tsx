@@ -1,3 +1,5 @@
+import { categories } from "@/data/catalog";
+import { CATALOG_VERSION, priceList, priceRfqItem } from "@/data/pricelist";
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 
 export type RfqItem = {
@@ -23,25 +25,36 @@ type RfqContextValue = {
 const RfqContext = createContext<RfqContextValue | null>(null);
 const STORAGE_KEY = "xjx-rfq-list";
 
+const currentIds = new Set([
+  ...priceList.map((row) => priceRfqItem(row).id),
+  ...categories.flatMap((category) => category.products.map((product) => `${CATALOG_VERSION}/${category.slug}/${product.slug}`)),
+]);
+export function retainCurrentRfqItems(value: unknown): RfqItem[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is RfqItem => item !== null && typeof item === "object" && currentIds.has(item.id) && typeof item.quantity === "string" && typeof item.note === "string" && (item.pricePosition === undefined || item.id === `pricelist-${CATALOG_VERSION}-${item.pricePosition}`));
+}
+
 export function RfqProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<RfqItem[]>([]);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) setItems(JSON.parse(raw) as RfqItem[]);
+      if (raw) setItems(retainCurrentRfqItems(JSON.parse(raw)));
     } catch {
       /* ignore */
-    }
+    } finally { setLoaded(true); }
   }, []);
 
   useEffect(() => {
+    if (!loaded) return;
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
     } catch {
       /* ignore */
     }
-  }, [items]);
+  }, [items, loaded]);
 
   const value = useMemo<RfqContextValue>(
     () => ({

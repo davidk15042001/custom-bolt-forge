@@ -16,7 +16,7 @@ import {
   priceRfqItem,
   type PriceSearch,
 } from "@/data/pricelist";
-import pdf from "@/assets/product-prices-contact.pdf.asset.json";
+import pdf from "@/assets/stainless-304-ddp-germany.pdf.asset.json";
 export function PriceList({
   category,
   search,
@@ -55,12 +55,13 @@ export function PriceList({
           </figure>
         ))}
       </div>
+      <p className="mb-4 border border-primary/30 bg-primary/5 p-3 text-sm font-semibold">{c.reference}</p>
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
         <span className="border border-primary/30 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary">
           {c.delivery} · {c.unit}
         </span>
         <Button variant="outline" asChild>
-          <a href={pdf.url} target="_blank" rel="noopener noreferrer">
+          <a href={pdf.url} download="Edelstahl-304-A2-DDP-Deutschland.pdf">
             {c.download}
           </a>
         </Button>
@@ -109,7 +110,7 @@ export function PriceList({
         <table className="w-full min-w-[760px] text-sm">
           <thead className="bg-secondary text-left">
             <tr>
-              {[c.position, c.standard, c.size, c.length, c.unit, ""].map((h, i) => (
+              {[c.position, c.standard, c.size, c.length, c.weight, c.unit, c.unitPrice, c.kgPrice, ""].map((h, i) => (
                 <th key={i} className="px-4 py-3">
                   {h}
                 </th>
@@ -133,20 +134,23 @@ export function PriceList({
                 </td>
                 <td className="spec-value px-4 py-3">{r.size}</td>
                 <td className="spec-value px-4 py-3">{r.length || "—"}</td>
+                <td className="whitespace-nowrap px-4 py-3">{new Intl.NumberFormat(lang === "de" ? "de-DE" : "en-GB", { minimumFractionDigits: 2 }).format(r.weightKg)}</td>
                 <td className="whitespace-nowrap px-4 py-3 font-semibold text-primary">
                   {formatPrice(r.priceCents, lang)}
                 </td>
+                <td className="whitespace-nowrap px-4 py-3">{new Intl.NumberFormat(lang === "de" ? "de-DE" : "en-GB", { minimumFractionDigits: 4, maximumFractionDigits: 4 }).format(r.unitPrice)}</td>
+                <td className="whitespace-nowrap px-4 py-3">{formatPrice(Math.round(r.pricePerKg * 100), lang)}</td>
                 <td className="px-4 py-3">
                   <Button
                     size="sm"
                     variant={
-                      items.some((i) => i.id === `pricelist-${r.position}`)
+                      items.some((i) => i.id === priceRfqItem(r).id)
                         ? "secondary"
                         : "default"
                     }
                     onClick={() => add(priceRfqItem(r))}
                   >
-                    {items.some((i) => i.id === `pricelist-${r.position}`) ? c.added : c.add}
+                    {items.some((i) => i.id === priceRfqItem(r).id) ? c.added : c.add}
                   </Button>
                 </td>
               </tr>
@@ -184,7 +188,7 @@ export function PriceOverview() {
   const t = useT();
   const c = priceText[lang];
   return (
-    <Section eyebrow={c.pricing} title={c.pdf} intro={c.scope}>
+    <Section eyebrow={c.pricing} title={c.pdf} intro={`${c.scope} ${c.reference}`}>
       <div className="grid gap-4 md:grid-cols-3">
         {["bolts", "nuts", "anchor-bolts"].map((cat) => (
           <article key={cat} className="overflow-hidden border border-border bg-card">
