@@ -1,11 +1,15 @@
-import { useState, type FormEvent, type ReactNode } from "react";
+import { useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useServerFn } from "@tanstack/react-start";
+import { useMutation } from "@tanstack/react-query";
+import { submitRfq } from "@/lib/rfq-submission.functions";
+import { rfqAccepts } from "@/lib/rfq-submission";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { buyerTypes, categories } from "@/data/catalog";
-import { useT } from "@/lib/i18n";
+import { useT, useLang } from "@/lib/i18n";
 
 export function Field({
   label,
@@ -29,14 +33,7 @@ export function Field({
 
 type Variant = "product" | "bom" | "custom" | "project" | "distributor" | "general";
 
-const accepts: Record<Variant, string> = {
-  product: ".pdf,.xls,.xlsx,.csv,.jpg,.jpeg,.png",
-  bom: ".xls,.xlsx,.csv,.pdf",
-  custom: ".pdf,.dwg,.dxf,.step,.stp,.jpg,.jpeg,.png,.xlsx",
-  project: ".pdf,.xls,.xlsx,.csv,.doc,.docx",
-  distributor: ".pdf,.xlsx,.csv",
-  general: ".pdf,.jpg,.jpeg,.png,.xlsx",
-};
+const accepts = rfqAccepts;
 
 export function RfqForm({
   variant = "product",
@@ -49,29 +46,51 @@ export function RfqForm({
 }) {
   const t = useT();
   const [fileNames, setFileNames] = useState<string[]>([]);
-  const [sending, setSending] = useState(false);
-
-  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const { lang } = useLang();
+  const save = useServerFn(submitRfq);
+  const mutation = useMutation({ mutationFn: save });
+  const locked = useRef(false);
+  const sending = mutation.isPending;
+  const messages = {
+    de: {
+      error:
+        "Die Anfrage konnte nicht gespeichert werden. Bitte versuche es erneut; deine Angaben bleiben erhalten.",
+      success: "Deine Anfrage wurde gespeichert.",
+      limits: "Maximal 10 Dateien, 10 MB pro Datei und insgesamt 20 MB.",
+    },
+    en: {
+      error: "Your request could not be saved. Please try again; your entries are preserved.",
+      success: "Your request has been saved.",
+      limits: "Up to 10 files, 10 MB per file and 20 MB in total.",
+    },
+    zh: {
+      error: "需求无法保存，请重试；填写的信息将保留。",
+      success: "您的需求已保存。",
+      limits: "最多10个文件，单个10 MB，总计20 MB。",
+    },
+  }[lang];
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (locked.current) return;
+    locked.current = true;
     const form = e.currentTarget;
     const data = new FormData(form);
-    const email = String(data.get("email") ?? "").trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      toast.error(t("Please enter a valid business email address.", "请输入有效的企业邮箱地址。"));
-      return;
-    }
-    setSending(true);
-    window.setTimeout(() => {
-      setSending(false);
+    data.set("variant", variant);
+    data.set("language", lang);
+    try {
+      const result = await mutation.mutateAsync({ data });
+      if (!result.ok) {
+        toast.error(messages.error);
+        return;
+      }
       form.reset();
       setFileNames([]);
-      toast.success(t("Request received", "已收到您的需求"), {
-        description: t(
-          "Our sales engineering team will review your requirement and reply by email.",
-          "我们的销售工程团队将审核您的需求并通过邮件回复。",
-        ),
-      });
-    }, 500);
+      toast.success(messages.success);
+    } catch {
+      toast.error(messages.error);
+    } finally {
+      locked.current = false;
+    }
   };
 
   const selectClass =
@@ -79,6 +98,9 @@ export function RfqForm({
 
   return (
     <form onSubmit={onSubmit} className="space-y-8">
+      <div hidden aria-hidden="true">
+        <input name="trap" tabIndex={-1} autoComplete="off" />
+      </div>
       <div>
         <p className="eyebrow mb-3">{t("Contact", "联系方式")}</p>
         <div className="grid gap-4 sm:grid-cols-2">
@@ -109,9 +131,13 @@ export function RfqForm({
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label={t("Buyer type", "采购类型")}>
               <select name="buyerType" className={selectClass} defaultValue="">
-                <option value="" disabled>{t("Select")}</option>
+                <option value="" disabled>
+                  {t("Select")}
+                </option>
                 {buyerTypes.map((b) => (
-                  <option key={b} value={b}>{t(b)}</option>
+                  <option key={b} value={b}>
+                    {t(b)}
+                  </option>
                 ))}
               </select>
             </Field>
@@ -130,7 +156,9 @@ export function RfqForm({
               <select name="category" className={selectClass} defaultValue="">
                 <option value="">{t("Select", "请选择")}</option>
                 {categories.map((c) => (
-                  <option key={c.slug} value={c.short}>{t(c.short)}</option>
+                  <option key={c.slug} value={c.short}>
+                    {t(c.short)}
+                  </option>
                 ))}
               </select>
             </Field>
@@ -153,7 +181,11 @@ export function RfqForm({
               <Input name="surface" maxLength={60} />
             </Field>
             <Field label={t("Standard / drawing", "标准 / 图纸")}>
-              <Input name="standard" placeholder={t("DIN / ISO / GB / drawing", "DIN / ISO / GB / 图纸")} maxLength={60} />
+              <Input
+                name="standard"
+                placeholder={t("DIN / ISO / GB / drawing", "DIN / ISO / GB / 图纸")}
+                maxLength={60}
+              />
             </Field>
             <Field label={t("Quantity", "数量")}>
               <Input name="quantity" maxLength={40} />
@@ -237,19 +269,30 @@ export function RfqForm({
             }
           >
             <label className="relative flex min-h-9 min-w-0 cursor-pointer items-center gap-3 border border-input bg-background px-3 py-2 text-sm focus-within:ring-2 focus-within:ring-ring">
-              <span className="shrink-0 bg-secondary px-3 py-1 text-xs font-medium">{t("Choose files", "选择文件")}</span>
-              <span className="min-w-0 truncate text-xs text-muted-foreground">{fileNames.length ? fileNames.join(", ") : t("No files selected", "未选择文件")}</span>
+              <span className="shrink-0 bg-secondary px-3 py-1 text-xs font-medium">
+                {t("Choose files", "选择文件")}
+              </span>
+              <span className="min-w-0 truncate text-xs text-muted-foreground">
+                {fileNames.length ? fileNames.join(", ") : t("No files selected", "未选择文件")}
+              </span>
               <input
                 type="file"
                 name="files"
                 aria-label={t("Choose files", "选择文件")}
                 multiple
                 accept={accepts[variant]}
-                onChange={(e) => setFileNames(Array.from(e.target.files ?? []).map((f) => f.name).slice(0, 10))}
+                onChange={(e) =>
+                  setFileNames(
+                    Array.from(e.target.files ?? [])
+                      .map((f) => f.name)
+                      .slice(0, 10),
+                  )
+                }
                 className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
               />
             </label>
           </Field>
+          <p className="text-xs text-muted-foreground">{messages.limits}</p>
           {fileNames.length > 0 && (
             <ul className="spec-value space-y-1 text-xs text-muted-foreground">
               {fileNames.map((n) => (

@@ -14,7 +14,52 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      rfq_submissions: {
+        Row: {
+          attachments: NonNullable<Json>
+          company: string
+          country: string
+          created_at: string
+          details: NonNullable<Json>
+          email: string
+          id: string
+          language: string
+          name: string
+          phone: string
+          suspected_spam: boolean
+          variant: string
+        }
+        ComputedFields: never
+        Insert: {
+          attachments?: NonNullable<Json>
+          company: string
+          country: string
+          created_at?: string
+          details?: NonNullable<Json>
+          email: string
+          id?: string
+          language?: string
+          name: string
+          phone?: string
+          suspected_spam?: boolean
+          variant: string
+        }
+        Update: {
+          attachments?: NonNullable<Json>
+          company?: string
+          country?: string
+          created_at?: string
+          details?: NonNullable<Json>
+          email?: string
+          id?: string
+          language?: string
+          name?: string
+          phone?: string
+          suspected_spam?: boolean
+          variant?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
